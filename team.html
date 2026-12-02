@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Class Schedules — Connecticut College</title>
+<style>
+  :root{ --navy:#002F5F; --light:#9EC3DE; --ink:#1c2733; --mut:#5a6b7c; --line:#d7e1ea; --bg:#f4f7fa; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+  header{ background:var(--navy); color:#fff; padding:18px 16px 14px; }
+  header .school{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--light); }
+  header h1{ margin:4px 0 2px; font-size:24px; line-height:1.15; }
+  header .sub{ font-size:13px; color:#dcebf7; }
+  main{ max-width:860px; margin:0 auto; padding:16px 14px 40px; }
+  .semtoggle{ display:flex; gap:8px; margin:4px 0 14px; }
+  .semtoggle button{ flex:1; padding:9px 10px; border:1px solid var(--navy); background:#fff; color:var(--navy); border-radius:8px; font-size:14px; font-weight:600; cursor:pointer; }
+  .semtoggle button.on{ background:var(--navy); color:#fff; }
+  .summary{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:14px; margin-bottom:16px; }
+  .summary b{ color:var(--navy); }
+  h2{ font-size:15px; letter-spacing:.06em; text-transform:uppercase; color:var(--navy); margin:20px 0 8px; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .card .who{ display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+  .card .name{ font-weight:700; font-size:16px; }
+  .card .yr{ color:var(--mut); font-size:13px; white-space:nowrap; }
+  .days{ margin-top:8px; font-size:14px; }
+  .days .d{ display:flex; gap:8px; padding:3px 0; border-top:1px dashed var(--line); }
+  .days .d:first-child{ border-top:none; }
+  .days .dl{ width:38px; font-weight:700; color:var(--navy); flex:none; }
+  .days .none{ color:var(--mut); }
+  .tag{ display:inline-block; font-size:11px; font-weight:700; letter-spacing:.04em; padding:2px 7px; border-radius:20px; background:var(--light); color:var(--navy); margin-left:8px; vertical-align:2px; }
+  .tag.grey{ background:#e6ecf2; color:var(--mut); }
+  .names{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .names .row{ display:flex; justify-content:space-between; padding:5px 0; border-top:1px dashed var(--line); font-size:14px; }
+  .names .row:first-child{ border-top:none; }
+  .names .yr{ color:var(--mut); }
+  footer{ color:var(--mut); font-size:12.5px; text-align:center; padding:0 16px 28px; }
+  .msg{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; font-size:15px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="school">Connecticut College · Strength and Conditioning</div>
+  <h1 id="teamName">Team Class Schedules</h1>
+  <div class="sub">Athletes' class schedules, collected by the Strength and Conditioning Staff</div>
+</header>
+<main id="app">
+  <div class="msg">Loading…</div>
+</main>
+<footer>Training times are arranged separately by the Strength and Conditioning Staff.</footer>
+
+<script>
+/* Class block times. Keys are the block IDs used in the collected data;
+   day prefixes: m=Mon, t=Tue, w=Wed, r=Thu, f=Fri. */
+function blk(start, label, kind){ return {start:start, label:label, kind:kind||""}; }
+var BLOCKS = {
+  "f50-0800": blk(480,"8:00–8:50 AM"),
+  "f50-0900": blk(540,"9:00–9:50 AM"),
+  "f50-1025": blk(625,"10:25–11:15 AM"),
+  "f50-1150": blk(710,"11:50 AM–12:40 PM"),
+  "f50-1315": blk(795,"1:15–2:05 PM"),
+  "f50-1445": blk(885,"2:45–3:35 PM"),
+  "m75-0900": blk(540,"9:00–10:15 AM"),
+  "m75-1025": blk(625,"10:25–11:40 AM"),
+  "m75-1150": blk(710,"11:50 AM–1:05 PM"),
+  "m75-1315": blk(795,"1:15–2:30 PM"),
+  "m75-1445": blk(885,"2:45–4:00 PM"),
+  "m75-1900": blk(1140,"7:00–8:15 PM"),
+  "lab-0900": blk(540,"9:00–11:45 AM","lab"),
+  "lab-1315": blk(795,"1:15–4:00 PM","lab"),
+  "lab-1900": blk(1140,"7:00–9:45 PM","lab"),
+  "aft-1615": blk(975,"4:15–5:30 PM"),
+  "aft-1615-50": blk(975,"4:15–5:05 PM")
+};
+(function(){
+  var dayPrefixes=["m","t","w","r","f"];
+  var base50={}, base75={}, k, p, i;
+  for (k in BLOCKS){
+    if (k.indexOf("f50-")===0) base50[k.slice(4)]=BLOCKS[k];
+    if (k.indexOf("m75-")===0) base75[k.slice(4)]=BLOCKS[k];
+  }
+  for (i=0;i<dayPrefixes.length;i++){
+    p=dayPrefixes[i];
+    for (k in base50) BLOCKS[p+"50-"+k]=base50[k];
+    for (k in base75) BLOCKS[p+"75-"+k]=base75[k];
+  }
+})();
+
+/* Fall teams whose season is finished by spring: their seniors are not
+   required to submit for Spring 2027. Same rule as the S&C coach view. */
+var FALL_TEAMS = {"Men's Soccer":1,"Women's Soccer":1,"Field Hockey":1,"Women's Volleyball":1,"Men's Cross Country":1,"Women's Cross Country":1,"Men's Water Polo":1};
+var DAYS = ["Mon","Tue","Wed","Thu","Fri"];
+var state = { semester:"Spring 2027" };
+
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function norm(s){ return String(s||"").trim().toLowerCase(); }
+function firstNameKey(name){ return String(name||"").trim().toLowerCase(); }
+
+function render(DATA){
+  var app = document.getElementById("app");
+  var params = new URLSearchParams(window.location.search);
+  var teamId = parseInt(params.get("team"), 10);
+  var team = null, i;
+  for (i=0;i<DATA.teams.length;i++){ if (DATA.teams[i].id===teamId) team = DATA.teams[i]; }
+  if (!team){
+    document.getElementById("teamName").textContent = "Team Class Schedules";
+    app.innerHTML = '<div class="msg">This page is specific to one team. Please use the link the Strength and Conditioning Staff sent for your team.</div>';
+    return;
+  }
+  document.getElementById("teamName").textContent = team.name + " — Class Schedules";
+  document.title = team.name + " Class Schedules — Connecticut College";
+
+  var sem = state.semester;
+  var subs = [];
+  for (i=0;i<DATA.submissions.length;i++){
+    var s = DATA.submissions[i];
+    if (s.teamId===team.id && s.semester===sem) subs.push(s);
+  }
+  var subByName = {};
+  for (i=0;i<subs.length;i++) subByName[norm(subs[i].athleteName)] = subs[i];
+
+  var springFall = (sem==="Spring 2027" && FALL_TEAMS[team.name]);
+  var athletes = team.athletes.slice().sort(function(a,b){ return firstNameKey(a.name) < firstNameKey(b.name) ? -1 : 1; });
+  var submittedCards = [], missing = [], requiredTotal = 0, submittedRequired = 0, notRequired = 0, bonusSubmitted = 0;
+  var rosterNames = {};
+  for (i=0;i<athletes.length;i++){
+    var a = athletes[i];
+    rosterNames[norm(a.name)] = 1;
+    var isNotRequired = springFall && a.classYear==="Sr.";
+    var sub = subByName[norm(a.name)];
+    if (isNotRequired) notRequired++; else requiredTotal++;
+    if (sub){
+      if (isNotRequired) bonusSubmitted++; else submittedRequired++;
+      submittedCards.push({name:a.name, classYear:a.classYear, sub:sub, bonus:isNotRequired});
+    } else {
+      missing.push({name:a.name, classYear:a.classYear, notRequired:isNotRequired});
+    }
+  }
+  /* Submissions whose name is not on the roster (typed in by the athlete) */
+  for (i=0;i<subs.length;i++){
+    if (!rosterNames[norm(subs[i].athleteName)]){
+      submittedCards.push({name:subs[i].athleteName, classYear:subs[i].classYear, sub:subs[i], bonus:false, offRoster:true});
+    }
+  }
+  submittedCards.sort(function(a,b){ return firstNameKey(a.name) < firstNameKey(b.name) ? -1 : 1; });
+
+  var html = "";
+  html += '<div class="semtoggle">'
+    + '<button data-sem="Fall 2026" class="'+(sem==="Fall 2026"?"on":"")+'">Fall 2026</button>'
+    + '<button data-sem="Spring 2027" class="'+(sem==="Spring 2027"?"on":"")+'">Spring 2027</button></div>';
+
+  var summary = '<b>' + submittedRequired + ' of ' + requiredTotal + '</b> athletes have submitted their ' + esc(sem) + ' class schedule.';
+  if (notRequired>0) summary += ' ' + notRequired + ' senior' + (notRequired===1?' is':'s are') + ' not required to submit.';
+  if (bonusSubmitted>0) summary += ' ' + bonusSubmitted + ' senior' + (bonusSubmitted===1?' has':'s have') + ' submitted anyway.';
+  html += '<div class="summary">' + summary + '</div>';
+
+  html += '<h2>Submitted (' + submittedCards.length + ')</h2>';
+  if (!submittedCards.length) html += '<div class="msg">No schedules submitted yet for ' + esc(sem) + '.</div>';
+  for (i=0;i<submittedCards.length;i++){
+    var c = submittedCards[i];
+    var byDay = {Mon:[],Tue:[],Wed:[],Thu:[],Fri:[]};
+    var blocks = c.sub.blocks || [];
+    for (var j=0;j<blocks.length;j++){
+      var b = blocks[j];
+      if (byDay[b.day]) byDay[b.day].push(b.blockId);
+    }
+    html += '<div class="card"><div class="who"><span class="name">' + esc(c.name)
+      + (c.bonus ? '<span class="tag">Senior · optional</span>' : '')
+      + (c.offRoster ? '<span class="tag grey">Name as submitted</span>' : '')
+      + '</span><span class="yr">' + esc(c.classYear||"") + '</span></div><div class="days">';
+    var anyBlocks = false;
+    for (var d=0; d<DAYS.length; d++){
+      var day = DAYS[d];
+      var ids = byDay[day].slice().sort(function(x,y){
+        var bx = BLOCKS[x], by = BLOCKS[y];
+        return (bx?bx.start:9999) - (by?by.start:9999);
+      });
+      if (!ids.length) continue;
+      anyBlocks = true;
+      var labels = [];
+      for (var k2=0;k2<ids.length;k2++){
+        var info = BLOCKS[ids[k2]];
+        labels.push(info ? info.label + (info.kind ? ' (' + info.kind + ')' : '') : ids[k2]);
+      }
+      html += '<div class="d"><span class="dl">' + day + '</span><span>' + esc(labels.join(', ')) + '</span></div>';
+    }
+    if (!anyBlocks) html += '<div class="d"><span class="none">No class blocks reported</span></div>';
+    html += '</div></div>';
+  }
+
+  html += '<h2>Not yet submitted (' + missing.length + ')</h2>';
+  if (!missing.length) html += '<div class="msg">Everyone required has submitted.</div>';
+  else {
+    html += '<div class="names">';
+    for (i=0;i<missing.length;i++){
+      html += '<div class="row"><span>' + esc(missing[i].name)
+        + (missing[i].notRequired ? '<span class="tag grey">Not required</span>' : '')
+        + '</span><span class="yr">' + esc(missing[i].classYear||"") + '</span></div>';
+    }
+    html += '</div>';
+  }
+
+  app.innerHTML = html;
+  var btns = app.querySelectorAll(".semtoggle button");
+  for (i=0;i<btns.length;i++){
+    btns[i].addEventListener("click", function(){
+      state.semester = this.getAttribute("data-sem");
+      render(DATA);
+    });
+  }
+}
+
+fetch("coach-data.json", {cache:"no-store"})
+  .then(function(r){ return r.json(); })
+  .then(render)
+  .catch(function(){
+    document.getElementById("app").innerHTML = '<div class="msg">Could not load the schedule data. Please try again in a few minutes.</div>';
+  });
+</script>
+</body>
+</html>
