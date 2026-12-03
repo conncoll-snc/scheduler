@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:58:46.573575+00:00",
+ "generatedAt": "2026-12-03T18:10:43.412370+00:00",
  "teams": [
   {
    "id": 1,
@@ -9124,6 +9124,33 @@
    ],
    "notes": "Thursday class will normally be at 01:15 PM - 02:30 PM but will sometimes (not sure how frequently yet) at 2:45 PM - 04:45 PM",
    "createdAt": "2026-12-03T17:56:21.836Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Sam Harley",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T18:08:30.706Z"
   }
  ],
  "abroad": [
