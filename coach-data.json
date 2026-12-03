@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:03:10.264189+00:00",
+ "generatedAt": "2026-12-03T17:10:04.571009+00:00",
  "teams": [
   {
    "id": 1,
@@ -8983,6 +8983,53 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T17:02:24.234Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Emile (EJ) Allain",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T17:08:11.593Z"
   }
  ],
  "abroad": [
