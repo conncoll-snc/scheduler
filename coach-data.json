@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T02:04:10.326394+00:00",
+ "generatedAt": "2026-12-03T02:15:38.026452+00:00",
  "teams": [
   {
    "id": 1,
@@ -4024,6 +4024,335 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T02:03:34.366Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Sean Fernandez-Davila",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "Tuesday I have lab from 4-6:45pm.",
+   "createdAt": "2026-12-03T02:14:31.976Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Chase Corcoran",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T02:14:32.057Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Connor Smith",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T02:14:32.096Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Mateo Cosentino",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T02:14:32.136Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Nicholas Warren",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0800"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0800"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T02:14:38.028Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Jayden Fokuo",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T02:14:38.176Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Quintus Simmons",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0800"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0800"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "I plan on taking online courses in the spring, but those aren't confirmed yet so I will try and work them around lifting times.",
+   "createdAt": "2026-12-03T02:14:38.251Z"
   }
  ]
 }
