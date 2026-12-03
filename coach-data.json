@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:38:34.660191Z",
+ "generatedAt": "2026-12-03T15:55:16.501533Z",
  "teams": [
   {
    "id": 1,
@@ -3540,6 +3540,1240 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Nick Schiliro",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:40.134Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Anna Sawyer",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    }
+   ],
+   "notes": "I will be working as much as I can also, but don\u2019t have a concrete schedule of that yet!",
+   "createdAt": "2026-12-03T15:52:40.096Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Sophia Virgilio",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:40.060Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteName": "Eloise Montagano",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "I have a lab on friday from 10:25-12:25 But that wasn\u2019t an option so I tried to block out that time.",
+   "createdAt": "2026-12-03T15:52:40.012Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Ruby Acharya",
+   "classYear": "Fy.",
+   "blocks": [],
+   "notes": "I have Career prep that starts 2nd half of the semester 10:25-11:40",
+   "createdAt": "2026-12-03T15:52:26.185Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Liam Doyle",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "I added in my accounting in-class tutoring as well, Tues and Thurs mornings.",
+   "createdAt": "2026-12-03T15:52:26.129Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 16,
+   "teamName": "Women's Ice Hockey",
+   "athleteName": "Elizabeth Bonner",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:26.090Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Caroline Villarin",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "My schedule is still being figured out, I need to add a class, and one might get switched, I will let you know as soon and I figure it out!",
+   "createdAt": "2026-12-03T15:52:26.028Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Julia Macheca",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0800"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0800"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:25.987Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Liam Schwartz",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:25.942Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Caroline Lukasik",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:25.874Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Isaac Nickell",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0800"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0800"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "Wednesdays I have a psych. lab from 10:25-12:25.",
+   "createdAt": "2026-12-03T15:52:25.790Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Ruby Acharya",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:08.416Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Maddie Bazinet",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:01.308Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Henry Dumler",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:01.283Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Becan O'Brien",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:01.255Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Owen Raymond",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:01.224Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Mia Dahlman",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    }
+   ],
+   "notes": "tues/thurs 2-4 class",
+   "createdAt": "2026-12-03T15:52:01.187Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Ava Virga",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "I have an additional individual study that has not set a time yet.",
+   "createdAt": "2026-12-03T15:52:01.151Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Austin Moore",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:01.107Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Kate Sullivan",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:52:01.025Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Sean Horkan",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:51:18.008Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Lily Saffer",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:51:17.892Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 15,
+   "teamName": "Men's Ice Hockey",
+   "athleteName": "Vinny Ipri",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:51:17.843Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Ava Gershon",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:51:17.807Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Sean McCarthy",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:51:17.753Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Carter Scott",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:51:17.712Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteName": "Regan Walke",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "I have a psych lab that meets from 10:25-12:25 on Wednesdays",
+   "createdAt": "2026-12-03T15:51:17.651Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Victoria Evans",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:51:17.557Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 14,
