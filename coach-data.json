@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T00:16:57.148825+00:00",
+ "generatedAt": "2026-12-03T01:22:53.970749+00:00",
  "teams": [
   {
    "id": 1,
@@ -1779,7 +1779,7 @@
     },
     {
      "id": 334,
-     "name": "Valeria Santiago Ded\u00f3s",
+     "name": "Valeria Santiago Dedós",
      "classYear": "Jr."
     }
    ]
@@ -3785,6 +3785,61 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T00:16:03.197Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Kimani Hopps",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "lab-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "lab-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T01:06:38.569Z"
   }
  ]
 }
