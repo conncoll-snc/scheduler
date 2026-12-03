@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:25:19.613Z",
+ "generatedAt": "2026-12-03T15:31:44.340425Z",
  "teams": [
   {
    "id": 1,
@@ -3548,40 +3548,40 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "I will be working as well I don't know when that will start though! Also might take a 5th class.",
@@ -3595,44 +3595,44 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "f75-1150",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1150"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "Looking to add work study in the spring but don't have that scheduled yet.",
@@ -3646,52 +3646,52 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-0800",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0800"
     },
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "w50-0800",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0800"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "f50-0800",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-0800"
     }
    ],
    "notes": "",
@@ -3705,44 +3705,44 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "aft-1615-50",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "aft-1615-50"
     },
     {
-     "blockId": "f75-1150",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1150"
     }
    ],
    "notes": "I am a TA for a class and the schedule is not out yet, so that is not included in here.",
@@ -3756,36 +3756,36 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t50-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1315"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-1445",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1445"
     }
    ],
    "notes": "",
@@ -3799,48 +3799,48 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1150",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1150"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     },
     {
-     "blockId": "lab-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "lab-0900"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "",
@@ -3854,32 +3854,32 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f75-1025",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1025"
     }
    ],
    "notes": "",
@@ -3893,36 +3893,36 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     }
    ],
    "notes": "",
@@ -3936,40 +3936,40 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "w50-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0900"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "w75-1150",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1150"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     }
    ],
    "notes": "",
@@ -3983,36 +3983,36 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     }
    ],
    "notes": "Tuesday I have lab from 4-6:45pm.",
@@ -4026,36 +4026,36 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     }
    ],
    "notes": "",
@@ -4069,36 +4069,36 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     }
    ],
    "notes": "",
@@ -4112,36 +4112,36 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     }
    ],
    "notes": "",
@@ -4155,48 +4155,48 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-0800",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0800"
     },
     {
-     "blockId": "m50-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1315"
     },
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "w50-0800",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0800"
     },
     {
-     "blockId": "w50-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "f50-0800",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-0800"
     },
     {
-     "blockId": "f50-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-1315"
     }
    ],
    "notes": "",
@@ -4210,40 +4210,40 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-1150",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1150"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "",
@@ -4257,48 +4257,48 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-0800",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0800"
     },
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "w50-0800",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0800"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "f50-0800",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-0800"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     },
     {
-     "blockId": "f75-1150",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1150"
     }
    ],
    "notes": "I plan on taking online courses in the spring, but those aren't confirmed yet so I will try and work them around lifting times.",
@@ -4312,32 +4312,32 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w50-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1315"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f50-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-1315"
     }
    ],
    "notes": "",
@@ -4351,32 +4351,32 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0900"
     },
     {
-     "blockId": "m50-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1315"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "",
@@ -4390,52 +4390,52 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "t75-1900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1900"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "w75-1900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "r75-1900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1900"
     },
     {
-     "blockId": "f75-1150",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1150"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "",
@@ -4449,48 +4449,48 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1025"
     },
     {
-     "blockId": "t50-0800",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-0800"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r50-0800",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-0800"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -4504,36 +4504,36 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -4547,36 +4547,36 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     }
    ],
    "notes": "",
@@ -4590,28 +4590,28 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     }
    ],
    "notes": "",
@@ -4625,44 +4625,44 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "",
@@ -4676,44 +4676,44 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "",
@@ -4727,28 +4727,28 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "m50-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     }
    ],
    "notes": "",
@@ -4762,40 +4762,40 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "",
@@ -4809,40 +4809,40 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-1025",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1025"
     }
    ],
    "notes": "",
@@ -4856,92 +4856,92 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m50-0800",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0800"
     },
     {
-     "blockId": "m50-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0900"
     },
     {
-     "blockId": "m50-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1025"
     },
     {
-     "blockId": "m50-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1150"
     },
     {
-     "blockId": "m50-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1445"
     },
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t50-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1315"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w50-0800",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0800"
     },
     {
-     "blockId": "w50-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0900"
     },
     {
-     "blockId": "w50-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1025"
     },
     {
-     "blockId": "w50-1150",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1150"
     },
     {
-     "blockId": "w50-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r50-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1315"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f50-1025",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-1025"
     },
     {
-     "blockId": "f75-1025",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1025"
     }
    ],
    "notes": "",
@@ -4955,40 +4955,40 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     }
    ],
    "notes": "",
@@ -5002,32 +5002,32 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     }
    ],
    "notes": "",
@@ -5041,44 +5041,44 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "f75-1150",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1150"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "",
@@ -5092,36 +5092,36 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     }
    ],
    "notes": "",
@@ -5135,36 +5135,36 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -5178,24 +5178,24 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "lab-1900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     }
    ],
    "notes": "",
@@ -5209,40 +5209,40 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -5256,28 +5256,28 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "Still figuring it out.",
@@ -5291,24 +5291,24 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t50-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -5322,40 +5322,40 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     }
    ],
    "notes": "",
@@ -5369,36 +5369,36 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "lab-1900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1900"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "lab-1900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1900"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -5412,44 +5412,44 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0900"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w50-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0900"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f50-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-0900"
     }
    ],
    "notes": "",
@@ -5463,40 +5463,40 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-0900"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t50-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1150"
     },
     {
-     "blockId": "t50-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1315"
     },
     {
-     "blockId": "w50-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-0900"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r50-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1150"
     },
     {
-     "blockId": "r50-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1315"
     },
     {
-     "blockId": "f50-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-0900"
     }
    ],
    "notes": "",
@@ -5510,36 +5510,36 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "lab-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "lab-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "",
@@ -5553,40 +5553,40 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m50-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1315"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w50-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1315"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f50-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-1315"
     }
    ],
    "notes": "",
@@ -5600,36 +5600,36 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "m50-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1025"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t50-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1150"
     },
     {
-     "blockId": "t50-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1315"
     },
     {
-     "blockId": "w50-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1025"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r50-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1150"
     },
     {
-     "blockId": "r50-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1315"
     }
    ],
    "notes": "",
@@ -5643,56 +5643,56 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "lab-1900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "aft-1615",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "aft-1615"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "The 1:15-4 slot is for open hours on Monday while I will be a Pre-Health Career Fellow and need to have 1-2 hours a week for hours where students can come meet me.  I just wanted to note to have it blocked.",
@@ -5706,28 +5706,28 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -5741,52 +5741,52 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     },
     {
-     "blockId": "f75-1025",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1025"
     },
     {
-     "blockId": "f75-1150",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1150"
     }
    ],
    "notes": "",
@@ -5800,36 +5800,36 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "Will likely be working Monday and Wednesday but hours unknown",
@@ -5843,32 +5843,32 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1315"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "",
@@ -5882,44 +5882,44 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1315"
     },
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "w50-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "f50-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f50-1315"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     }
    ],
    "notes": "",
@@ -5933,36 +5933,36 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "w75-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1315"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "f75-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1315"
     }
    ],
    "notes": "The second half of the semester I have 9am  Career Preparation",
@@ -5976,48 +5976,48 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "lab-1900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "aft-1615",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "aft-1615"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "",
@@ -6031,36 +6031,36 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     }
    ],
    "notes": "",
@@ -6074,32 +6074,32 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "",
@@ -6113,48 +6113,48 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "m50-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1025"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t50-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1150"
     },
     {
-     "blockId": "t50-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1315"
     },
     {
-     "blockId": "t50-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1445"
     },
     {
-     "blockId": "w50-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r50-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1150"
     },
     {
-     "blockId": "r50-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1315"
     },
     {
-     "blockId": "r50-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1445"
     }
    ],
    "notes": "",
@@ -6168,44 +6168,44 @@
    "classYear": "Fy.",
    "blocks": [
     {
-     "blockId": "m50-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m50-1025"
     },
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w50-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w50-1025"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     }
    ],
    "notes": "",
@@ -6219,40 +6219,40 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "lab-1900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1900"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     }
    ],
    "notes": "",
@@ -6266,44 +6266,44 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     },
     {
-     "blockId": "f75-1025",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-1025"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "",
@@ -6317,36 +6317,36 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     }
    ],
    "notes": "",
@@ -6360,52 +6360,52 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "lab-1315"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
-     "blockId": "f75-0900",
-     "day": "Fri"
+     "day": "Fri",
+     "blockId": "f75-0900"
     }
    ],
    "notes": "",
@@ -6419,36 +6419,36 @@
    "classYear": "Sr.",
    "blocks": [
     {
-     "blockId": "m75-0900",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-0900"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1150",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1150"
     },
     {
-     "blockId": "t75-1445",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1445"
     },
     {
-     "blockId": "w75-0900",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-0900"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1150",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1150"
     },
     {
-     "blockId": "r75-1445",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1445"
     }
    ],
    "notes": "",
@@ -6462,44 +6462,44 @@
    "classYear": "Jr.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "m75-1150",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1150"
     },
     {
-     "blockId": "m75-1445",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1445"
     },
     {
-     "blockId": "t50-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t50-1025"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "w75-1445",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1445"
     },
     {
-     "blockId": "r50-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r50-1025"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "lab-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "lab-1315"
     }
    ],
    "notes": "Writing tutor at the ARC schedule unknown atm",
@@ -6513,40 +6513,216 @@
    "classYear": "So.",
    "blocks": [
     {
-     "blockId": "m75-1025",
-     "day": "Mon"
+     "day": "Mon",
+     "blockId": "m75-1025"
     },
     {
-     "blockId": "t75-0900",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-0900"
     },
     {
-     "blockId": "t75-1025",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1025"
     },
     {
-     "blockId": "t75-1315",
-     "day": "Tue"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
-     "blockId": "w75-1025",
-     "day": "Wed"
+     "day": "Wed",
+     "blockId": "w75-1025"
     },
     {
-     "blockId": "r75-0900",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-0900"
     },
     {
-     "blockId": "r75-1025",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1025"
     },
     {
-     "blockId": "r75-1315",
-     "day": "Thu"
+     "day": "Thu",
+     "blockId": "r75-1315"
     }
    ],
    "notes": "I will be registering for an additional class to overpoint, unsure when that info will be available for me to send to you",
    "createdAt": "2026-12-03T15:23:17.186Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteName": "Elizabeth Bonner",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:29:23.865Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 9,
+   "teamName": "Men's Rowing",
+   "athleteName": "Cade Brekken",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:29:42.312Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Jeremiah McCarthy",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:29:54.216Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Ariel Belson",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T15:30:08.476Z"
   }
  ],
  "abroad": [
@@ -6584,6 +6760,41 @@
    "teamName": "Men's Soccer",
    "athleteId": 3,
    "athleteName": "Thomas Rooney"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 83,
+   "athleteName": "Isabelle Steiner"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 77,
+   "athleteName": "Reese Ziegler"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 95,
+   "athleteName": "Emily Kulpa"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 76,
+   "athleteName": "Serena Moore"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 73,
+   "athleteName": "Meredith du Four"
   }
  ]
 }
