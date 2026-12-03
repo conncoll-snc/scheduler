@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:55:16.501533Z",
+ "generatedAt": "2026-12-03T16:02:52.075542Z",
  "teams": [
   {
    "id": 1,
@@ -3540,6 +3540,237 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Trevor Potenti",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-1445"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T16:00:21.026Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Tyler Callander",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T16:00:20.975Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 15,
+   "teamName": "Men's Ice Hockey",
+   "athleteName": "Arty Mirante",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1445"
+    }
+   ],
+   "notes": "Psych Stats lab Wednesday Night at 8",
+   "createdAt": "2026-12-03T16:00:20.943Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Kate Rocchio",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T16:00:20.904Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Georgia Perkins",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T16:00:20.849Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 22,
