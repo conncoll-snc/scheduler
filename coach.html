@@ -229,7 +229,7 @@
     <section class="panel" aria-labelledby="h-heat">
       <h2 id="h-heat">Heat map — who can lift, hour by hour</h2>
       <p class="panel-sub">Each cell: big number = athletes available for the <strong>full hour (FULL)</strong>; small number = additional <strong>tardy</strong> athletes. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted.</p>
-      <div class="heat-wrap"><table class="heat" id="heatTable" aria-label="Lift availability heat map, Monday to Friday, 6 AM to 5 PM"></table></div>
+      <div class="heat-wrap"><table class="heat" id="heatTable" aria-label="Lift availability heat map, Monday to Friday, 6 AM to 6 PM"></table></div>
       <div class="legend">
         <span><span class="sw" style="background:#002F5F"></span>Most full-hour athletes</span>
         <span><span class="sw" style="background:#9EC3DE"></span>Some</span>
@@ -364,7 +364,7 @@ var BLOCKS = {
 })();
 /* Hourly lift slots 6:00 AM – 5:00 PM */
 var SLOTS = [];
-for (var h = 6; h < 17; h++) SLOTS.push({start:h*60, end:(h+1)*60});
+for (var h = 6; h < 18; h++) SLOTS.push({start:h*60, end:(h+1)*60});
 /* Fall teams whose season is finished by spring: their seniors are not required to lift in Spring 2027 */
 var FALL_TEAMS = {"Men's Soccer":1,"Women's Soccer":1,"Field Hockey":1,"Women's Volleyball":1,"Men's Cross Country":1,"Women's Cross Country":1,"Men's Water Polo":1};
 var YEARS = ["Fy.","So.","Jr.","Sr."];
