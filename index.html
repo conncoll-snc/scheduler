@@ -194,8 +194,7 @@
           <h2><span class="step">1</span> Semester</h2>
           <p class="hint">Which semester is this schedule for?</p>
           <div class="seg" role="group" aria-label="Semester">
-            <button type="button" id="semFall" aria-pressed="false">Fall 2026</button>
-            <button type="button" id="semSpring" aria-pressed="false">Spring 2027</button>
+            <button type="button" id="semSpring" aria-pressed="true">Spring 2027</button>
           </div>
           <p class="field-error" id="err-semester">Please pick a semester.</p>
         </section>
@@ -336,22 +335,15 @@
       ];
 
       var state = {
-        semester: "",
+        semester: "Spring 2027",
         typedYear: "",
         selected: { mon: {}, tue: {}, wed: {}, thu: {}, fri: {} }
       };
 
       var $ = function (id) { return document.getElementById(id); };
 
-      /* ---------- Semester ---------- */
-      function setSemester(val, btnOn, btnOff) {
-        state.semester = val;
-        btnOn.setAttribute("aria-pressed", "true");
-        btnOff.setAttribute("aria-pressed", "false");
-        $("err-semester").classList.remove("show");
-      }
-      $("semFall").addEventListener("click", function () { setSemester("Fall 2026", $("semFall"), $("semSpring")); });
-      $("semSpring").addEventListener("click", function () { setSemester("Spring 2027", $("semSpring"), $("semFall")); });
+      /* ---------- Semester (Spring 2027 only) ---------- */
+      $("semSpring").setAttribute("aria-pressed", "true");
 
       /* ---------- Team & name ---------- */
       var teamSel = $("teamSel"), nameSel = $("nameSel");
