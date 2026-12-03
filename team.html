@@ -178,13 +178,14 @@ function render(DATA){
   if (bonusSubmitted>0) summary += ' ' + bonusSubmitted + ' senior' + (bonusSubmitted===1?' has':'s have') + ' submitted anyway.';
   if (abroadCount>0) summary += ' ' + abroadCount + ' athlete' + (abroadCount===1?' is':'s are') + ' abroad for ' + esc(sem) + ' — no schedule expected.';
   html += '<div class="summary">' + summary + '</div>';
-  /* Class-busy heat map: submitted athletes in class per weekday/hour.
-     Class commitments only — no availability or slot analysis. */
+  /* Availability heat map (Lea, Dec 3, 2026 — replaces the original
+     in-class counts): each cell shows how many submitted athletes are
+     AVAILABLE that hour, meaning not in class. Hours from 6 PM on are
+     grayed out as "Data Not collected". */
   var HOURS = [];
   for (var hh=8; hh<=21; hh++) HOURS.push(hh*60);
   function hourLabel(m){ var h24 = Math.floor(m/60); var ap = h24>=12 ? "p" : "a"; var h12 = h24%12; if (h12===0) h12=12; return h12+ap; }
   var counts = {Mon:{},Tue:{},Wed:{},Thu:{},Fri:{}};
-  var maxCount = 0;
   for (i=0;i<subs.length;i++){
     var sb = subs[i].blocks || [];
     var hits = {};
@@ -200,25 +201,39 @@ function render(DATA){
       var hp = hk.split("|");
       var hd = hp[0], hv = parseInt(hp[1], 10);
       counts[hd][hv] = (counts[hd][hv]||0) + 1;
-      if (counts[hd][hv] > maxCount) maxCount = counts[hd][hv];
     }
   }
-  html += '<h2>In class by hour</h2><div class="hmwrap"><table class="hm"><tr><th></th>';
-  for (var hi2=0; hi2<HOURS.length; hi2++) html += '<th>' + hourLabel(HOURS[hi2]) + '</th>';
+  var maxAvail = 0;
+  for (var dA=0; dA<DAYS.length; dA++){
+    for (var hA=0; hA<HOURS.length; hA++){
+      if (HOURS[hA] >= 1080) continue;
+      var av = subs.length - (counts[DAYS[dA]][HOURS[hA]] || 0);
+      if (av > maxAvail) maxAvail = av;
+    }
+  }
+  html += '<h2>Available by hour</h2><div class="hmwrap"><table class="hm"><tr><th></th>';
+  for (var hi2=0; hi2<HOURS.length; hi2++){
+    if (HOURS[hi2] < 1080) html += '<th>' + hourLabel(HOURS[hi2]) + '</th>';
+    else if (HOURS[hi2] === 1080) html += '<th colspan="4" style="background:#e6ecf2;color:var(--mut)">Data Not collected</th>';
+  }
   html += '</tr>';
   for (var d2=0; d2<DAYS.length; d2++){
     var dayName = DAYS[d2];
     html += '<tr><td class="dl">' + dayName + '</td>';
     for (var hi3=0; hi3<HOURS.length; hi3++){
-      var cval = counts[dayName][HOURS[hi3]] || 0;
-      var alpha = (cval===0 || maxCount===0) ? 0 : 0.15 + 0.85*(cval/maxCount);
+      if (HOURS[hi3] >= 1080){
+        if (HOURS[hi3] === 1080) html += '<td colspan="4" style="background:#e6ecf2"></td>';
+        continue;
+      }
+      var cval = subs.length - (counts[dayName][HOURS[hi3]] || 0);
+      var alpha = (cval===0 || maxAvail===0) ? 0 : 0.15 + 0.85*(cval/maxAvail);
       var bg = cval===0 ? '#ffffff' : 'rgba(0,47,95,' + alpha.toFixed(2) + ')';
       var fg = alpha > 0.55 ? '#ffffff' : 'var(--ink)';
       html += '<td style="background:' + bg + ';color:' + fg + '">' + cval + '</td>';
     }
     html += '</tr>';
   }
-  html += '</table></div><div class="hmcap">Number of athletes in class during each hour, counting only the ' + subs.length + ' who have submitted so far. Class commitments only.</div>';
+  html += '</table></div><div class="hmcap">Number of athletes available during each hour — not in class — counting only the ' + subs.length + ' who have submitted so far. Hours from 6 PM on are grayed out: data not collected.</div>';
 
   html += '<h2>Submitted (' + submittedCards.length + ')</h2>';
   if (!submittedCards.length) html += '<div class="msg">No schedules submitted yet for ' + esc(sem) + '.</div>';
@@ -254,15 +269,41 @@ function render(DATA){
     html += '</div></div>';
   }
 
-  html += '<h2>Not yet submitted (' + missing.length + ')</h2>';
-  if (!missing.length) html += '<div class="msg">Everyone required has submitted.</div>';
+  /* Bottom sections (Lea, Dec 3, 2026): Required still to submit, then
+     Currently on roster, then Abroad. */
+  var requiredMissing = missing.filter(function(m){ return !m.notRequired && !m.abroad; });
+  html += '<h2>Required — still to submit (' + requiredMissing.length + ')</h2>';
+  if (!requiredMissing.length) html += '<div class="msg">Everyone required has submitted.</div>';
   else {
     html += '<div class="names">';
-    for (i=0;i<missing.length;i++){
-      html += '<div class="row"><span>' + esc(missing[i].name)
-        + (missing[i].notRequired ? '<span class="tag grey">Not required</span>' : '')
-        + (missing[i].abroad ? '<span class="tag">Abroad</span>' : '')
-        + '</span><span class="yr">' + esc(missing[i].classYear||"") + '</span></div>';
+    for (i=0;i<requiredMissing.length;i++){
+      html += '<div class="row"><span>' + esc(requiredMissing[i].name) + '</span><span class="yr">' + esc(requiredMissing[i].classYear||"") + '</span></div>';
+    }
+    html += '</div>';
+  }
+
+  html += '<h2>Currently on roster (' + athletes.length + ')</h2>';
+  if (!athletes.length) html += '<div class="msg">No athletes on this roster.</div>';
+  else {
+    html += '<div class="names">';
+    for (i=0;i<athletes.length;i++){
+      var ra = athletes[i];
+      var rNotReq = springFall && ra.classYear==="Sr.";
+      html += '<div class="row"><span>' + esc(ra.name)
+        + (rNotReq ? '<span class="tag grey">Not required</span>' : '')
+        + (abroadSet[norm(ra.name)] ? '<span class="tag">Abroad</span>' : '')
+        + '</span><span class="yr">' + esc(ra.classYear||"") + '</span></div>';
+    }
+    html += '</div>';
+  }
+
+  var abroadMissing = missing.filter(function(m){ return m.abroad; });
+  html += '<h2>Abroad (' + abroadMissing.length + ')</h2>';
+  if (!abroadMissing.length) html += '<div class="msg">No one is marked abroad for ' + esc(sem) + '.</div>';
+  else {
+    html += '<div class="names">';
+    for (i=0;i<abroadMissing.length;i++){
+      html += '<div class="row"><span>' + esc(abroadMissing[i].name) + '<span class="tag">Abroad</span></span><span class="yr">' + esc(abroadMissing[i].classYear||"") + '</span></div>';
     }
     html += '</div>';
   }
