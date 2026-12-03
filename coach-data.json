@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T21:28:37.295207+00:00",
+ "generatedAt": "2026-12-03T21:44:57.692833+00:00",
  "teams": [
   {
    "id": 1,
@@ -9896,6 +9896,108 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T21:26:29.885Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 10,
+   "teamName": "Women's Rowing",
+   "athleteName": "Lea Murphy",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "aft-1615"
+    },
+    {
+     "day": "Tue",
+     "blockId": "aft-1615-50"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T21:43:00.216Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 10,
+   "teamName": "Women's Rowing",
+   "athleteName": "Lea Murphy",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "aft-1615"
+    },
+    {
+     "day": "Tue",
+     "blockId": "aft-1615-50"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T21:43:19.920Z"
   }
  ],
  "abroad": [
