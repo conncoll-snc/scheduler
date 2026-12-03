@@ -34,7 +34,17 @@
   .names .row{ display:flex; justify-content:space-between; padding:5px 0; border-top:1px dashed var(--line); font-size:14px; }
   .names .row:first-child{ border-top:none; }
   .names .yr{ color:var(--mut); }
+  .hmwrap{ overflow-x:auto; background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px; }
+  table.hm{ border-collapse:collapse; font-size:12px; min-width:560px; width:100%; }
+  table.hm th, table.hm td{ border:1px solid var(--line); text-align:center; padding:4px 2px; }
+  table.hm th{ color:var(--navy); background:#eef4fa; font-weight:700; }
+  table.hm td.dl{ font-weight:700; color:var(--navy); background:#eef4fa; }
+  .hmcap{ font-size:12.5px; color:var(--mut); margin:6px 2px 0; }
   footer{ color:var(--mut); font-size:12.5px; text-align:center; padding:0 16px 28px; }
+  .syncbar{ display:flex; align-items:center; gap:10px; margin:2px 0 12px; }
+  .syncbar button{ padding:9px 16px; border:none; background:var(--navy); color:#fff; border-radius:8px; font-size:14px; font-weight:700; cursor:pointer; }
+  .syncbar button:disabled{ opacity:.6; }
+  .syncbar .stamp{ font-size:13px; color:var(--mut); }
   .msg{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; font-size:15px; }
 </style>
 </head>
@@ -44,33 +54,36 @@
   <h1 id="teamName">Team Class Schedules</h1>
   <div class="sub">Athletes' class schedules, collected by the Strength and Conditioning Staff</div>
 </header>
-<main id="app">
+<main>
+  <div class="syncbar"><button id="syncBtn" type="button">Sync now</button><span class="stamp" id="syncStamp">Loading…</span></div>
+  <div id="app">
   <div class="msg">Loading…</div>
+</div>
 </main>
 <footer>Training times are arranged separately by the Strength and Conditioning Staff.</footer>
 
 <script>
 /* Class block times. Keys are the block IDs used in the collected data;
    day prefixes: m=Mon, t=Tue, w=Wed, r=Thu, f=Fri. */
-function blk(start, label, kind){ return {start:start, label:label, kind:kind||""}; }
+function blk(start, end, label, kind){ return {start:start, end:end, label:label, kind:kind||""}; }
 var BLOCKS = {
-  "f50-0800": blk(480,"8:00–8:50 AM"),
-  "f50-0900": blk(540,"9:00–9:50 AM"),
-  "f50-1025": blk(625,"10:25–11:15 AM"),
-  "f50-1150": blk(710,"11:50 AM–12:40 PM"),
-  "f50-1315": blk(795,"1:15–2:05 PM"),
-  "f50-1445": blk(885,"2:45–3:35 PM"),
-  "m75-0900": blk(540,"9:00–10:15 AM"),
-  "m75-1025": blk(625,"10:25–11:40 AM"),
-  "m75-1150": blk(710,"11:50 AM–1:05 PM"),
-  "m75-1315": blk(795,"1:15–2:30 PM"),
-  "m75-1445": blk(885,"2:45–4:00 PM"),
-  "m75-1900": blk(1140,"7:00–8:15 PM"),
-  "lab-0900": blk(540,"9:00–11:45 AM","lab"),
-  "lab-1315": blk(795,"1:15–4:00 PM","lab"),
-  "lab-1900": blk(1140,"7:00–9:45 PM","lab"),
-  "aft-1615": blk(975,"4:15–5:30 PM"),
-  "aft-1615-50": blk(975,"4:15–5:05 PM")
+  "f50-0800": blk(480,530,"8:00–8:50 AM"),
+  "f50-0900": blk(540,590,"9:00–9:50 AM"),
+  "f50-1025": blk(625,675,"10:25–11:15 AM"),
+  "f50-1150": blk(710,760,"11:50 AM–12:40 PM"),
+  "f50-1315": blk(795,845,"1:15–2:05 PM"),
+  "f50-1445": blk(885,935,"2:45–3:35 PM"),
+  "m75-0900": blk(540,615,"9:00–10:15 AM"),
+  "m75-1025": blk(625,700,"10:25–11:40 AM"),
+  "m75-1150": blk(710,785,"11:50 AM–1:05 PM"),
+  "m75-1315": blk(795,870,"1:15–2:30 PM"),
+  "m75-1445": blk(885,960,"2:45–4:00 PM"),
+  "m75-1900": blk(1140,1215,"7:00–8:15 PM"),
+  "lab-0900": blk(540,705,"9:00–11:45 AM","lab"),
+  "lab-1315": blk(795,960,"1:15–4:00 PM","lab"),
+  "lab-1900": blk(1140,1305,"7:00–9:45 PM","lab"),
+  "aft-1615": blk(975,1050,"4:15–5:30 PM"),
+  "aft-1615-50": blk(975,1025,"4:15–5:05 PM")
 };
 (function(){
   var dayPrefixes=["m","t","w","r","f"];
@@ -153,6 +166,43 @@ function render(DATA){
   if (notRequired>0) summary += ' ' + notRequired + ' senior' + (notRequired===1?' is':'s are') + ' not required to submit.';
   if (bonusSubmitted>0) summary += ' ' + bonusSubmitted + ' senior' + (bonusSubmitted===1?' has':'s have') + ' submitted anyway.';
   html += '<div class="summary">' + summary + '</div>';
+  /* Class-busy heat map: submitted athletes in class per weekday/hour.
+     Class commitments only — no availability or slot analysis. */
+  var HOURS = [];
+  for (var hh=8; hh<=21; hh++) HOURS.push(hh*60);
+  function hourLabel(m){ var h24 = Math.floor(m/60); var ap = h24>=12 ? "p" : "a"; var h12 = h24%12; if (h12===0) h12=12; return h12+ap; }
+  var counts = {Mon:{},Tue:{},Wed:{},Thu:{},Fri:{}};
+  var maxCount = 0;
+  for (i=0;i<subs.length;i++){
+    var sb = subs[i].blocks || [];
+    for (var bj=0; bj<sb.length; bj++){
+      var bb = BLOCKS[sb[bj].blockId];
+      if (!bb || !counts[sb[bj].day]) continue;
+      for (var hi=0; hi<HOURS.length; hi++){
+        var hm0 = HOURS[hi];
+        if (bb.start < hm0+60 && bb.end > hm0){
+          counts[sb[bj].day][hm0] = (counts[sb[bj].day][hm0]||0) + 1;
+          if (counts[sb[bj].day][hm0] > maxCount) maxCount = counts[sb[bj].day][hm0];
+        }
+      }
+    }
+  }
+  html += '<h2>In class by hour</h2><div class="hmwrap"><table class="hm"><tr><th></th>';
+  for (var hi2=0; hi2<HOURS.length; hi2++) html += '<th>' + hourLabel(HOURS[hi2]) + '</th>';
+  html += '</tr>';
+  for (var d2=0; d2<DAYS.length; d2++){
+    var dayName = DAYS[d2];
+    html += '<tr><td class="dl">' + dayName + '</td>';
+    for (var hi3=0; hi3<HOURS.length; hi3++){
+      var cval = counts[dayName][HOURS[hi3]] || 0;
+      var alpha = (cval===0 || maxCount===0) ? 0 : 0.15 + 0.85*(cval/maxCount);
+      var bg = cval===0 ? '#ffffff' : 'rgba(0,47,95,' + alpha.toFixed(2) + ')';
+      var fg = alpha > 0.55 ? '#ffffff' : 'var(--ink)';
+      html += '<td style="background:' + bg + ';color:' + fg + '">' + cval + '</td>';
+    }
+    html += '</tr>';
+  }
+  html += '</table></div><div class="hmcap">Number of athletes in class during each hour, counting only the ' + subs.length + ' who have submitted so far. Class commitments only.</div>';
 
   html += '<h2>Submitted (' + submittedCards.length + ')</h2>';
   if (!submittedCards.length) html += '<div class="msg">No schedules submitted yet for ' + esc(sem) + '.</div>';
@@ -210,12 +260,34 @@ function render(DATA){
   }
 }
 
-fetch("coach-data.json", {cache:"no-store"})
-  .then(function(r){ return r.json(); })
-  .then(render)
-  .catch(function(){
-    document.getElementById("app").innerHTML = '<div class="msg">Could not load the schedule data. Please try again in a few minutes.</div>';
-  });
+var DATA = null;
+function fmtStamp(iso){
+  try {
+    var d = new Date(iso);
+    return d.toLocaleString("en-US", {timeZone:"America/New_York", month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}) + " ET";
+  } catch(e){ return ""; }
+}
+function loadData(){
+  var btn = document.getElementById("syncBtn");
+  var stamp = document.getElementById("syncStamp");
+  btn.disabled = true;
+  stamp.textContent = "Syncing…";
+  fetch("coach-data.json?t=" + Date.now(), {cache:"no-store"})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      DATA = d;
+      stamp.textContent = "Last updated " + fmtStamp(d.generatedAt);
+      btn.disabled = false;
+      render(DATA);
+    })
+    .catch(function(){
+      stamp.textContent = "Could not load — tap Sync now to try again.";
+      btn.disabled = false;
+      if (!DATA) document.getElementById("app").innerHTML = '<div class="msg">Could not load the schedule data. Please try again in a few minutes.</div>';
+    });
+}
+document.getElementById("syncBtn").addEventListener("click", loadData);
+loadData();
 </script>
 </body>
 </html>
