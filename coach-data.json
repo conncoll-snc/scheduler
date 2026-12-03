@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T04:05:29.158601+00:00",
+ "generatedAt": "2026-12-03T04:35:35.989197+00:00",
  "teams": [
   {
    "id": 1,
@@ -4611,6 +4611,57 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T04:01:06.641Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Axel Nilsen",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T04:31:59.419Z"
   }
  ]
 }
