@@ -133,20 +133,31 @@ function render(DATA){
   for (i=0;i<subs.length;i++) subByName[norm(subs[i].athleteName)] = subs[i];
 
   var springFall = (sem==="Spring 2027" && FALL_TEAMS[team.name]);
+  /* Abroad marks published by the Strength and Conditioning Staff: athletes
+     away for the semester — on the roster, but no schedule is expected. */
+  var abroadSet = {};
+  var abroadList = (DATA.abroad||[]);
+  for (i=0;i<abroadList.length;i++){
+    var am = abroadList[i];
+    if (am.semester===sem && am.teamId===team.id) abroadSet[norm(am.athleteName)] = 1;
+  }
   var athletes = team.athletes.slice().sort(function(a,b){ return firstNameKey(a.name) < firstNameKey(b.name) ? -1 : 1; });
-  var submittedCards = [], missing = [], requiredTotal = 0, submittedRequired = 0, notRequired = 0, bonusSubmitted = 0;
+  var submittedCards = [], missing = [], requiredTotal = 0, submittedRequired = 0, notRequired = 0, bonusSubmitted = 0, abroadCount = 0;
   var rosterNames = {};
   for (i=0;i<athletes.length;i++){
     var a = athletes[i];
     rosterNames[norm(a.name)] = 1;
     var isNotRequired = springFall && a.classYear==="Sr.";
     var sub = subByName[norm(a.name)];
-    if (isNotRequired) notRequired++; else requiredTotal++;
+    var isAbroad = !!abroadSet[norm(a.name)];
+    if (isNotRequired) notRequired++;
+    else if (isAbroad && !sub) abroadCount++;
+    else requiredTotal++;
     if (sub){
       if (isNotRequired) bonusSubmitted++; else submittedRequired++;
       submittedCards.push({name:a.name, classYear:a.classYear, sub:sub, bonus:isNotRequired});
     } else {
-      missing.push({name:a.name, classYear:a.classYear, notRequired:isNotRequired});
+      missing.push({name:a.name, classYear:a.classYear, notRequired:isNotRequired, abroad:isAbroad});
     }
   }
   /* Submissions whose name is not on the roster (typed in by the athlete) */
@@ -165,6 +176,7 @@ function render(DATA){
   var summary = '<b>' + submittedRequired + ' of ' + requiredTotal + '</b> athletes have submitted their ' + esc(sem) + ' class schedule.';
   if (notRequired>0) summary += ' ' + notRequired + ' senior' + (notRequired===1?' is':'s are') + ' not required to submit.';
   if (bonusSubmitted>0) summary += ' ' + bonusSubmitted + ' senior' + (bonusSubmitted===1?' has':'s have') + ' submitted anyway.';
+  if (abroadCount>0) summary += ' ' + abroadCount + ' athlete' + (abroadCount===1?' is':'s are') + ' abroad for ' + esc(sem) + ' — no schedule expected.';
   html += '<div class="summary">' + summary + '</div>';
   /* Class-busy heat map: submitted athletes in class per weekday/hour.
      Class commitments only — no availability or slot analysis. */
@@ -249,6 +261,7 @@ function render(DATA){
     for (i=0;i<missing.length;i++){
       html += '<div class="row"><span>' + esc(missing[i].name)
         + (missing[i].notRequired ? '<span class="tag grey">Not required</span>' : '')
+        + (missing[i].abroad ? '<span class="tag">Abroad</span>' : '')
         + '</span><span class="yr">' + esc(missing[i].classYear||"") + '</span></div>';
     }
     html += '</div>';
