@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:36:32.717861+00:00",
+  "generatedAt": "2026-12-03T00:07:27.249789+00:00",
   "teams": [
     {
       "id": 1,
@@ -3691,6 +3691,57 @@
       ],
       "notes": "",
       "createdAt": "2026-12-02T23:35:48.211Z"
+    },
+    {
+      "semester": "Spring 2027",
+      "teamId": 1,
+      "teamName": "Men's Soccer",
+      "athleteName": "Ebenezer Lamptey",
+      "classYear": "So.",
+      "blocks": [
+        {
+          "day": "Mon",
+          "blockId": "m75-1025"
+        },
+        {
+          "day": "Mon",
+          "blockId": "m75-1150"
+        },
+        {
+          "day": "Tue",
+          "blockId": "t75-0900"
+        },
+        {
+          "day": "Tue",
+          "blockId": "t75-1315"
+        },
+        {
+          "day": "Wed",
+          "blockId": "w75-1025"
+        },
+        {
+          "day": "Thu",
+          "blockId": "r75-0900"
+        },
+        {
+          "day": "Thu",
+          "blockId": "r75-1315"
+        },
+        {
+          "day": "Thu",
+          "blockId": "lab-1315"
+        },
+        {
+          "day": "Thu",
+          "blockId": "aft-1615-50"
+        },
+        {
+          "day": "Fri",
+          "blockId": "f75-1150"
+        }
+      ],
+      "notes": "I am a TA for a class and the schedule is not out yet, so that is not included in here.",
+      "createdAt": "2026-12-03T00:05:37.626Z"
     }
   ]
 }
