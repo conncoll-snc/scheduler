@@ -175,16 +175,20 @@ function render(DATA){
   var maxCount = 0;
   for (i=0;i<subs.length;i++){
     var sb = subs[i].blocks || [];
+    var hits = {};
     for (var bj=0; bj<sb.length; bj++){
       var bb = BLOCKS[sb[bj].blockId];
       if (!bb || !counts[sb[bj].day]) continue;
       for (var hi=0; hi<HOURS.length; hi++){
         var hm0 = HOURS[hi];
-        if (bb.start < hm0+60 && bb.end > hm0){
-          counts[sb[bj].day][hm0] = (counts[sb[bj].day][hm0]||0) + 1;
-          if (counts[sb[bj].day][hm0] > maxCount) maxCount = counts[sb[bj].day][hm0];
-        }
+        if (bb.start < hm0+60 && bb.end > hm0) hits[sb[bj].day + "|" + hm0] = 1;
       }
+    }
+    for (var hk in hits){
+      var hp = hk.split("|");
+      var hd = hp[0], hv = parseInt(hp[1], 10);
+      counts[hd][hv] = (counts[hd][hv]||0) + 1;
+      if (counts[hd][hv] > maxCount) maxCount = counts[hd][hv];
     }
   }
   html += '<h2>In class by hour</h2><div class="hmwrap"><table class="hm"><tr><th></th>';
