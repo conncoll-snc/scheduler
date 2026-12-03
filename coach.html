@@ -163,6 +163,12 @@
   .fatal{color:var(--bad)}
 
   dialog{border:1.5px solid var(--navy);border-radius:12px;background:var(--surface);color:var(--ink);max-width:440px;width:calc(100% - 32px);padding:20px}
+  .chip{font:inherit;font-size:13px;padding:6px 10px;margin:0 6px 6px 0;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .edit-day{margin:0 0 10px}
+  .edit-day .dl{font-weight:700;color:var(--navy);font-size:13.5px;margin-bottom:4px}
+  #editDlg{max-width:600px}
+  #editNotes{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
   dialog::backdrop{background:rgba(0,20,40,.55)}
   dialog h3{margin:0 0 8px;font-size:19px}
   dialog p{font-size:15px;margin:0 0 10px}
@@ -307,6 +313,19 @@
   </div>
 </dialog>
 
+<dialog id="editDlg" aria-labelledby="editTitle">
+  <h3 id="editTitle">Edit submission</h3>
+  <p id="editWho"></p>
+  <div id="editDays"></div>
+  <label class="flabel" for="editNotes">Notes</label>
+  <textarea id="editNotes" rows="3"></textarea>
+  <p style="font-size:13.5px;color:var(--ink-soft)">Tap the class blocks to correct them. The fix shows on this page right away and is sent to the sync — the app data and Sheet backup catch up within a few minutes.</p>
+  <div class="dlg-actions">
+    <button type="button" class="btn" id="editSave">Save changes</button>
+    <button type="button" class="btn" id="editCancel">Cancel</button>
+  </div>
+</dialog>
+
 <script>
 "use strict";
 /* ============ Config ============ */
@@ -446,6 +465,14 @@ function isPendingReflected(p){
     var exists=(DATA.submissions||[]).some(function(s){ return submissionMatchesPending(s,p,team); });
     return !exists;
   }
+  if(type==="EDIT_SUBMISSION"){
+    var esubs=DATA.submissions||[];
+    var oldSub=esubs.filter(function(s){ return submissionMatchesPending(s,p,team); })[0];
+    if(oldSub) return blocksKeyList(oldSub.blocks)===blocksKeyList(p.blocks) && (oldSub.notes||"")===(p.notes||"");
+    return esubs.some(function(s){
+      return s.semester===p.semester && normName(s.athleteName)===normName(p.athleteName) && blocksKeyList(s.blocks)===blocksKeyList(p.blocks) && (s.notes||"")===(p.notes||"");
+    });
+  }
   if(type==="ADD_ATHLETE"){
     if(!team) return false;
     return (team.athletes||[]).some(function(a){ return normName(a.name)===normName(p.athleteName) && (!p.newClassYear || a.classYear===p.newClassYear); });
@@ -492,6 +519,13 @@ function applyPendingLocally(p){
         return !(m.semester===p.semester && String(m.teamId)===String(p.teamId) && normName(m.athleteName)===normName(p.athleteName));
       });
     }
+    return;
+  }
+  if(type==="EDIT_SUBMISSION"){
+    if(!DATA.submissions) return;
+    DATA.submissions.forEach(function(s){
+      if(submissionMatchesPending(s,p,team)){ s.blocks=p.blocks||[]; s.notes=p.notes||""; }
+    });
     return;
   }
   if(!team) return;
@@ -780,6 +814,61 @@ function sendAction(fields, successMsg, btn, pending){
   }).then(function(){ if (btn) btn.disabled=false; });
 }
 
+/* ============ Edit a submission ============ */
+var DAY_PREFIX={Mon:"m",Tue:"t",Wed:"w",Thu:"r",Fri:"f"};
+var editCtx=null;
+function blocksKeyList(blocks){
+  return (blocks||[]).map(function(b){ return b.day+"|"+b.blockId; }).sort().join(",");
+}
+function openEditSubmission(team, s){
+  var sel={};
+  DAYS.forEach(function(d){ sel[d]={}; });
+  (s.blocks||[]).forEach(function(b){ if(sel[b.day]) sel[b.day][b.blockId]=true; });
+  editCtx={team:team, sub:s, sel:sel};
+  $("editWho").textContent=s.athleteName+" — "+team.name+" · "+s.semester+" · submitted "+(s.createdAt?fmtSubmitted(s.createdAt):"—");
+  var html="";
+  DAYS.forEach(function(d){
+    var ids=Object.keys(BLOCKS).filter(function(id){
+      return id.indexOf(DAY_PREFIX[d])===0 || id.indexOf("lab-")===0 || id.indexOf("aft-")===0;
+    }).sort(function(a,b){ return BLOCKS[a].start-BLOCKS[b].start; });
+    html+='<div class="edit-day"><div class="dl">'+DAY_FULL[d]+'</div>';
+    ids.forEach(function(id){
+      var lab=BLOCKS[id].label.replace(/ (class|lab|block)$/,"");
+      html+='<button type="button" class="chip" data-day="'+d+'" data-block="'+id+'" aria-pressed="'+(sel[d][id]?"true":"false")+'">'+esc(lab)+'</button>';
+    });
+    html+='</div>';
+  });
+  $("editDays").innerHTML=html;
+  $("editNotes").value=s.notes||"";
+  var chips=$("editDays").querySelectorAll(".chip");
+  for (var i=0;i<chips.length;i++){
+    chips[i].addEventListener("click", function(){
+      var d=this.getAttribute("data-day"), id=this.getAttribute("data-block");
+      if (editCtx.sel[d][id]){ delete editCtx.sel[d][id]; this.setAttribute("aria-pressed","false"); }
+      else { editCtx.sel[d][id]=true; this.setAttribute("aria-pressed","true"); }
+    });
+  }
+  var dlg=$("editDlg");
+  if (typeof dlg.showModal==="function") dlg.showModal(); else dlg.setAttribute("open","");
+}
+function saveEditSubmission(btn){
+  if(!editCtx) return;
+  var team=editCtx.team, s=editCtx.sub;
+  var blocks=[];
+  DAYS.forEach(function(d){
+    Object.keys(editCtx.sel[d]).sort(function(a,b){ return (BLOCKS[a]?BLOCKS[a].start:0)-(BLOCKS[b]?BLOCKS[b].start:0); }).forEach(function(id){
+      blocks.push({day:d, blockId:id, label:(BLOCKS[id]?BLOCKS[id].label.replace(/ (class|lab|block)$/,""):id)});
+    });
+  });
+  var notes=$("editNotes").value.trim();
+  var payload="EDIT_SUBMISSION "+JSON.stringify({blocks:blocks, notes:notes});
+  var cleanBlocks=blocks.map(function(b){ return {day:b.day, blockId:b.blockId}; });
+  var pending={type:"EDIT_SUBMISSION", action:"EDIT_SUBMISSION", semester:s.semester, team:team.name, teamId:team.id, athleteName:s.athleteName, createdAt:s.createdAt||"", blocks:cleanBlocks, notes:notes};
+  $("editDlg").close();
+  editCtx=null;
+  sendAction({action:"EDIT_SUBMISSION", semester:s.semester, team:team.name, athleteName:s.athleteName, submissionTimestamp:s.createdAt||"", notes:payload}, "Corrected submission for "+s.athleteName+" sent", btn, pending);
+}
+
 /* ============ Rendering ============ */
 function render(){
   var team=currentTeam(); if(!team) return;
@@ -981,9 +1070,17 @@ function renderSubmissions(team, an){
       '<div class="meta">Submitted '+(s.createdAt?esc(fmtSubmitted(s.createdAt)):"—")+' · '+esc(s.semester||"")+'</div>'+
       '<div class="blocks">'+blockSummary(s)+'</div>'+
       (s.notes?'<div class="notes">“'+esc(s.notes)+'”</div>':"")+
-      '<div class="row-actions"><button type="button" class="btn danger small" data-del="'+idx+'">Delete submission</button>'+
-      '<span class="hint">Sends DELETE_SUBMISSION to the sync — removed on this page right away; the app data and Sheet backup catch up within a few minutes.</span></div></article>';
+      '<div class="row-actions"><button type="button" class="btn small" data-edit-sub="'+idx+'">Edit submission</button>'+
+      '<button type="button" class="btn danger small" data-del="'+idx+'">Delete submission</button>'+
+      '<span class="hint">Edit corrects the class blocks or notes; Delete removes the submission entirely. Both show on this page right away — the app data and Sheet backup catch up within a few minutes.</span></div></article>';
   }).join("");
+  var ebtns=el.querySelectorAll("[data-edit-sub]");
+  for (var j2=0;j2<ebtns.length;j2++){
+    ebtns[j2].addEventListener("click", function(){
+      var s2=an.subs[parseInt(this.getAttribute("data-edit-sub"),10)];
+      openEditSubmission(team, s2);
+    });
+  }
   var btns=el.querySelectorAll("[data-del]");
   for (var i=0;i<btns.length;i++){
     btns[i].addEventListener("click", function(){
@@ -1161,6 +1258,8 @@ function init(){
     if (this.value){ window.open("team.html?team="+encodeURIComponent(this.value), "_blank"); this.value=""; }
   });
   $("dlgCancel").addEventListener("click", function(){ $("confirmDlg").close(); pendingConfirm=null; });
+  $("editCancel").addEventListener("click", function(){ $("editDlg").close(); editCtx=null; });
+  $("editSave").addEventListener("click", function(){ saveEditSubmission(this); });
   $("dlgConfirm").addEventListener("click", function(){
     $("confirmDlg").close();
     if (pendingConfirm){ var f=pendingConfirm; pendingConfirm=null; f(); }
