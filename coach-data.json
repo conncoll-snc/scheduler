@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T16:20:35.281228+00:00",
+ "generatedAt": "2026-12-03T16:30:05.577873+00:00",
  "teams": [
   {
    "id": 1,
@@ -6550,45 +6550,6 @@
   },
   {
    "semester": "Spring 2027",
-   "teamId": 3,
-   "teamName": "Field Hockey",
-   "athleteName": "Elizabeth Bonner",
-   "classYear": "Jr.",
-   "blocks": [
-    {
-     "day": "Mon",
-     "blockId": "m75-1315"
-    },
-    {
-     "day": "Mon",
-     "blockId": "m75-1445"
-    },
-    {
-     "day": "Tue",
-     "blockId": "t50-1025"
-    },
-    {
-     "day": "Tue",
-     "blockId": "lab-1315"
-    },
-    {
-     "day": "Wed",
-     "blockId": "w75-1315"
-    },
-    {
-     "day": "Wed",
-     "blockId": "w75-1445"
-    },
-    {
-     "day": "Thu",
-     "blockId": "r50-1025"
-    }
-   ],
-   "notes": "",
-   "createdAt": "2026-12-03T15:29:23.865Z"
-  },
-  {
-   "semester": "Spring 2027",
    "teamId": 9,
    "teamName": "Men's Rowing",
    "athleteName": "Cade Brekken",
@@ -8412,6 +8373,115 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T16:19:39.478Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteName": "Elizabeth Bonner",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T16:27:03.853Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Hadley Levendusky",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    }
+   ],
+   "notes": "Tutoring: haven't confirmed a time with my professor yet, but normally 2 hours once a week\nIndependent study: 30 min meeting once a week, no confirmed time yet",
+   "createdAt": "2026-12-03T16:27:52.846Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 16,
+   "teamName": "Women's Ice Hockey",
+   "athleteName": "Caitlin Pierce",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Mon",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    }
+   ],
+   "notes": "Have another class from coast guard but it's pending",
+   "createdAt": "2026-12-03T16:27:52.881Z"
   }
  ],
  "abroad": [
