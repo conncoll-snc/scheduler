@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T16:49:20.199103+00:00",
+ "generatedAt": "2026-12-03T16:58:34.969162+00:00",
  "teams": [
   {
    "id": 1,
@@ -8776,6 +8776,45 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T16:46:17.129Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Stevie Thomsen",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T16:57:35.982Z"
   }
  ],
  "abroad": [
