@@ -212,8 +212,8 @@
     <div class="status-banner" id="banner" role="status" aria-live="polite"></div>
 
     <section class="panel" aria-labelledby="h-top5">
-      <h2 id="h-top5">Top 5 best lift slots</h2>
-      <p class="panel-sub" id="top5sub">Ranked by how many submitted athletes can be there for the <strong>full hour</strong>. Tardy athletes (over 20 usable minutes, but arriving late or leaving early for class + 15 min travel each way) are shown as a bonus count. A lift is only led with <strong>10 or more full-hour athletes</strong> — except small-roster teams, which lift no matter what.</p>
+      <h2 id="h-top5">Top 5 best lift slots — 8 AM to 3 PM</h2>
+      <p class="panel-sub" id="top5sub">Ranked by how many submitted athletes can be there for the <strong>full hour</strong>. Only slots starting between 8:00 AM and 3:00 PM are ranked — the 6 and 7 AM slots are always the fullest and late afternoon fills more easily, so this list focuses on the hardest hours to schedule. Tardy athletes (over 20 usable minutes, but arriving late or leaving early for class + 15 min travel each way) are shown as a bonus count. A lift is only led with <strong>10 or more full-hour athletes</strong> — except small-roster teams, which lift no matter what.</p>
       <ol class="top5" id="top5"></ol>
     </section>
 
@@ -754,7 +754,13 @@ function slotViable(cell, an){
 }
 function renderTop5(team, an, heat){
   var all=[];
-  heat.forEach(function(row){ row.forEach(function(c){ all.push(c); }); });
+  heat.forEach(function(row){ row.forEach(function(c){
+    /* Top 5 ranks only the hard-to-fill daytime slots: starts from 8 AM
+       through 3 PM. The 6 and 7 AM slots are always fullest (classes have
+       not started yet) and late afternoon fills more easily, so those
+       slots are not ranked here. The heat map below still shows all hours. */
+    if (c.slot.start>=480 && c.slot.start<=900) all.push(c);
+  }); });
   all.sort(function(a,b){
     if (b.full!==a.full) return b.full-a.full;
     if ((b.full+b.tardy)!==(a.full+a.tardy)) return (b.full+b.tardy)-(a.full+a.tardy);
