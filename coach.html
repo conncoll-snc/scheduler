@@ -201,8 +201,8 @@
         </div>
       </div>
       <div class="links-row">
-        <a href="https://lj-debug133.github.io/conncoll-schedule-form/" target="_blank" rel="noopener">Student schedule form</a>
-        <a href="https://lj-debug133.github.io/conncoll-schedule-form/coach-data.json" target="_blank" rel="noopener">Live data file this page reads</a>
+        <a href="https://conncoll-snc.github.io/scheduler/" target="_blank" rel="noopener">Student schedule form</a>
+        <a href="https://conncoll-snc.github.io/scheduler/coach-data.json" target="_blank" rel="noopener">Live data file this page reads</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSczyc0AZxRDsn5U7UCobf231HbBBYnD30TC4FeDRzUVW51Hlw/viewform" target="_blank" rel="noopener">Coach actions form (backup)</a>
       </div>
       <p class="sync-note" style="margin-top:12px">This page reads the live data file, which the sync refreshes <strong>every 15 minutes</strong>. While this page is open it <strong>re-checks for new data every 15 minutes</strong> on its own. The <strong>Sync now</strong> button at the top does more than refresh the view: it <strong>requests a real sync run</strong> — a watcher picks the request up within about a minute — pulls the newest published copy right away, and <strong>re-checks again after about 30 seconds, after about 90 seconds, and again about 3 minutes later</strong>, when new submissions and pending changes should be in. When you delete a submission or change the roster, <strong>the change shows on this page right away</strong> and the app data and Sheet backup catch up <strong>within a few minutes</strong>.</p>
@@ -296,7 +296,7 @@
 <script>
 "use strict";
 /* ============ Config ============ */
-var DATA_URL = "https://lj-debug133.github.io/conncoll-schedule-form/coach-data.json";
+var DATA_URL = "https://conncoll-snc.github.io/scheduler/coach-data.json";
 var FORM_RESPONSE_URL = "https://docs.google.com/forms/d/e/1FAIpQLSczyc0AZxRDsn5U7UCobf231HbBBYnD30TC4FeDRzUVW51Hlw/formResponse";
 /* Entry IDs extracted from the live Coach Actions form (FB_PUBLIC_LOAD_DATA_) */
 var ENTRY = {
