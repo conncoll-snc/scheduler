@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:16:58.104204+00:00",
+ "generatedAt": "2026-12-03T19:32:35.860298+00:00",
  "teams": [
   {
    "id": 1,
@@ -9527,6 +9527,81 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T19:15:54.353Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 16,
+   "teamName": "Women's Ice Hockey",
+   "athleteName": "Christy Chan",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0800"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0800"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "Music lessons - usually 1:30-2:30pm on Mondays\nWork study part time - Tuesdays 12:30-3pm",
+   "createdAt": "2026-12-03T19:31:02.292Z"
   }
  ],
  "abroad": [
