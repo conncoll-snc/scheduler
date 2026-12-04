@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T21:58:52.021538+00:00",
+ "generatedAt": "2026-12-04T22:38:07.533672+00:00",
  "teams": [
   {
    "id": 1,
@@ -11983,6 +11983,45 @@
    ],
    "notes": "I am adding a fifth class but can\u2019t submit it yet because I have to wait 2 weeks to get an overprint form from the school",
    "createdAt": "2026-12-04T21:56:26.987Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Tyler Zilinski",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-04T22:36:22.573Z"
   }
  ],
  "abroad": [
