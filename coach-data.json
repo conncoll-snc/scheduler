@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:18:19.046376+00:00",
+ "generatedAt": "2026-12-03T23:59:17.397620+00:00",
  "teams": [
   {
    "id": 1,
@@ -10276,6 +10276,100 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T23:16:05.820Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Vivian Smith",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "Friday AM Nursing Home Shift",
+   "createdAt": "2026-12-03T23:56:32.457Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 9,
+   "teamName": "Men's Rowing",
+   "athleteName": "Ian Bone",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "Might add a fifth class which would be Tuesday and Thursday at 10:25-11:40",
+   "createdAt": "2026-12-03T23:56:57.071Z"
   }
  ],
  "abroad": [
