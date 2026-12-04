@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T20:03:43.180054Z",
+ "generatedAt": "2026-12-04T20:08:12.193116Z",
  "teams": [
   {
    "id": 1,
@@ -11852,6 +11852,13 @@
    "teamName": "Women's Volleyball",
    "athleteId": 100,
    "athleteName": "Sarah Woodhouse"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 94,
+   "athleteName": "Ellie Costanza"
   }
  ]
 }
