@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:12:48.019162+00:00",
+ "generatedAt": "2026-12-04T16:55:15.539184+00:00",
  "teams": [
   {
    "id": 1,
@@ -10890,6 +10890,41 @@
    ],
    "notes": "My class I put down from 10:25-11:40 , 11:50-12:40 on Wednesday is really just one class from 10:25-12:25. I also have lab from 6-8:45 pm on Thursday.",
    "createdAt": "2026-12-04T16:08:46.412Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Cam Danchak",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-04T16:53:08.411Z"
   }
  ],
  "abroad": [
