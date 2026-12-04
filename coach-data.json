@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:38:07.533672+00:00",
+ "generatedAt": "2026-12-04T22:49:56.768465Z",
  "teams": [
   {
    "id": 1,
@@ -12022,6 +12022,53 @@
    ],
    "notes": "",
    "createdAt": "2026-12-04T22:36:22.573Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Tatum Walker",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    }
+   ],
+   "notes": "N/A as of right now",
+   "createdAt": "2026-12-04T22:48:04.385Z"
   }
  ],
  "abroad": [
