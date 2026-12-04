@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T02:07:54.756183+00:00",
+ "generatedAt": "2026-12-04T05:34:48.692566+00:00",
  "teams": [
   {
    "id": 1,
@@ -10608,6 +10608,49 @@
    ],
    "notes": "",
    "createdAt": "2026-12-04T02:06:17.086Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 15,
+   "teamName": "Men's Ice Hockey",
+   "athleteName": "Shawn Leary",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1445"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-04T05:33:00.007Z"
   }
  ],
  "abroad": [
