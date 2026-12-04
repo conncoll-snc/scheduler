@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T18:39:42.705103+00:00",
+ "generatedAt": "2026-12-04T18:53:13.589565+00:00",
  "teams": [
   {
    "id": 1,
@@ -11396,6 +11396,92 @@
    ],
    "notes": "",
    "createdAt": "2026-12-04T18:38:03.451Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 10,
+   "teamName": "Women's Rowing",
+   "athleteName": "Sasha Jansujwicz",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-04T18:52:39.374Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 11,
+   "teamName": "M/W Tennis",
+   "athleteName": "Mary Ella Prendergast",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-04T18:52:39.442Z"
   }
  ],
  "abroad": [
