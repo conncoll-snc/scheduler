@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:55:15.539184+00:00",
+ "generatedAt": "2026-12-04T17:41:43.086810+00:00",
  "teams": [
   {
    "id": 1,
@@ -10997,6 +10997,34 @@
    "teamName": "Men's Soccer",
    "athleteId": 3,
    "athleteName": "Thomas Rooney"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 4,
+   "teamName": "Women's Volleyball",
+   "athleteId": 98,
+   "athleteName": "Sienna McCormack"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 4,
+   "teamName": "Women's Volleyball",
+   "athleteId": 101,
+   "athleteName": "Emma Hoffmann"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 4,
+   "teamName": "Women's Volleyball",
+   "athleteId": 107,
+   "athleteName": "Josie Kelly"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 4,
+   "teamName": "Women's Volleyball",
+   "athleteId": 100,
+   "athleteName": "Sarah Woodhouse"
   }
  ]
 }
