@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T15:08:47.762744+00:00",
+ "generatedAt": "2026-12-04T16:12:48.019162+00:00",
  "teams": [
   {
    "id": 1,
@@ -10831,6 +10831,65 @@
    ],
    "notes": "",
    "createdAt": "2026-12-04T15:05:56.125Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 10,
+   "teamName": "Women's Rowing",
+   "athleteName": "Lauren Hudson",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "My class I put down from 10:25-11:40 , 11:50-12:40 on Wednesday is really just one class from 10:25-12:25. I also have lab from 6-8:45 pm on Thursday.",
+   "createdAt": "2026-12-04T16:08:46.412Z"
   }
  ],
  "abroad": [
