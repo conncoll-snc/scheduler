@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T18:28:30.443616+00:00",
+ "generatedAt": "2026-12-04T18:39:42.705103+00:00",
  "teams": [
   {
    "id": 1,
@@ -11349,6 +11349,53 @@
    ],
    "notes": "",
    "createdAt": "2026-12-04T18:28:00.906Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Ryan Driscoll",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-04T18:38:03.451Z"
   }
  ],
  "abroad": [
