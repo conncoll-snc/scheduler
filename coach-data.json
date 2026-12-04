@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:15:40.648716+00:00",
+ "generatedAt": "2026-12-04T00:20:58.120101+00:00",
  "teams": [
   {
    "id": 1,
@@ -10413,6 +10413,33 @@
    ],
    "notes": "",
    "createdAt": "2026-12-04T00:13:12.273Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Finley Regan",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-04T00:19:23.420Z"
   }
  ],
  "abroad": [
