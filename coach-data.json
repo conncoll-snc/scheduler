@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:52:21.543287Z",
+ "generatedAt": "2026-12-05T01:08:37.978029Z",
  "teams": [
   {
    "id": 1,
@@ -229,7 +229,7 @@
     {
      "id": 43,
      "name": "Lila Cervino",
-     "classYear": "Fy."
+     "classYear": "Jr."
     },
     {
      "id": 44,
@@ -12127,6 +12127,13 @@
    "semester": "Spring 2027",
    "teamId": 3,
    "teamName": "Field Hockey",
+   "athleteId": 94,
+   "athleteName": "Ellie Costanza"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
    "athleteId": 95,
    "athleteName": "Emily Kulpa"
   },
@@ -12197,13 +12204,6 @@
    "semester": "Spring 2027",
    "teamId": 4,
    "teamName": "Women's Volleyball",
-   "athleteId": 98,
-   "athleteName": "Sienna McCormack"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 4,
-   "teamName": "Women's Volleyball",
    "athleteId": 101,
    "athleteName": "Emma Hoffmann"
   },
@@ -12223,10 +12223,10 @@
   },
   {
    "semester": "Spring 2027",
-   "teamId": 3,
-   "teamName": "Field Hockey",
-   "athleteId": 94,
-   "athleteName": "Ellie Costanza"
+   "teamId": 4,
+   "teamName": "Women's Volleyball",
+   "athleteId": 98,
+   "athleteName": "Sienna McCormack"
   }
  ]
 }
