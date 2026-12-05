@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T18:33:40.693368+00:00",
+ "generatedAt": "2026-12-05T19:05:19.173820+00:00",
  "teams": [
   {
    "id": 1,
@@ -12298,6 +12298,49 @@
    ],
    "notes": "",
    "createdAt": "2026-12-05T18:31:08.957Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 10,
+   "teamName": "Women's Rowing",
+   "athleteName": "Anna LoGiudice",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-05T19:00:34.444Z"
   }
  ],
  "abroad": [
