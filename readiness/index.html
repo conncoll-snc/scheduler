@@ -1051,13 +1051,13 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
   function loadData(bust){
     var hadData=!!state.raw;
     if(!hadData) $('dataStatus').textContent='Loading workbook data...';
-    // First load reads the copy bundled with this page (same origin, always
-    // reachable) and falls back to the live file, then to the embedded copy.
-    // Refresh tries the live file first so new workbook entries show up,
-    // and never blanks a working page if every fetch fails.
+    // Always try the live data file first (cache-busted on refresh, and on
+    // initial load too so the hosted GitHub Pages link opens on current
+    // workbook data by itself), then fall back to the bundled asset, then
+    // to the embedded copy. Never blanks a working page if every fetch fails.
     var attempts=hadData
       ? [function(){ return fetchJSON(DATA_URL,true); }, function(){ return fetchJSON(LOCAL_DATA_URL,true); }]
-      : [function(){ return fetchJSON(LOCAL_DATA_URL,bust); }, function(){ return fetchJSON(DATA_URL,bust); }];
+      : [function(){ return fetchJSON(DATA_URL,bust); }, function(){ return fetchJSON(LOCAL_DATA_URL,bust); }];
     var chain=Promise.reject(new Error('start'));
     attempts.forEach(function(fn){ chain=chain.catch(fn); });
     return chain.then(function(json){ initFromData(json); }).catch(function(err){
