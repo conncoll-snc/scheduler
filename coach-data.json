@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:46:42.749929+00:00",
+ "generatedAt": "2026-12-06T22:42:20.409479+00:00",
  "teams": [
   {
    "id": 1,
@@ -12619,6 +12619,53 @@
    ],
    "notes": "",
    "createdAt": "2026-12-06T21:45:57.648Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Kiran Singh-Andrews",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "lab-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-06T22:40:49.041Z"
   }
  ],
  "abroad": [
