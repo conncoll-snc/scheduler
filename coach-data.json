@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T14:19:36.396075+00:00",
+ "generatedAt": "2026-12-06T17:04:22.246637+00:00",
  "teams": [
   {
    "id": 1,
@@ -12419,6 +12419,49 @@
    ],
    "notes": "",
    "createdAt": "2026-12-06T14:17:32.223Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Dylan McGuirk",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-06T17:00:46.153Z"
   }
  ],
  "abroad": [
