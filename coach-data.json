@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:35:03.932382+00:00",
+ "generatedAt": "2026-12-07T20:38:01.387070+00:00",
  "teams": [
   {
    "id": 1,
@@ -14330,6 +14330,65 @@
    ],
    "notes": "I have work on Wednesdays 2:45-4",
    "createdAt": "2026-12-07T20:34:26.156Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 16,
+   "teamName": "Women's Ice Hockey",
+   "athleteName": "Christine Oar",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-07T20:37:04.762Z"
   }
  ],
  "abroad": [
