@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:11:39.632640+00:00",
+ "generatedAt": "2026-12-07T21:19:41.784963+00:00",
  "teams": [
   {
    "id": 1,
@@ -14436,6 +14436,61 @@
    ],
    "notes": "",
    "createdAt": "2026-12-07T21:10:57.648Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 11,
+   "teamName": "M/W Tennis",
+   "athleteName": "Marylove Reynolds",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-07T21:18:39.501Z"
   }
  ],
  "abroad": [
