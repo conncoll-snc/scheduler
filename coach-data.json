@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T02:59:38.630818+00:00",
+ "generatedAt": "2026-12-07T04:12:08.361767+00:00",
  "teams": [
   {
    "id": 1,
@@ -12846,6 +12846,53 @@
    ],
    "notes": "",
    "createdAt": "2026-12-07T02:57:06.506Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Jack Muscarella",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "lab-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-07T04:10:44.804Z"
   }
  ],
  "abroad": [
