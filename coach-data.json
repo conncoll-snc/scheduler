@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:19:41.784963+00:00",
+ "generatedAt": "2026-12-07T21:46:07.851032+00:00",
  "teams": [
   {
    "id": 1,
@@ -14491,6 +14491,37 @@
    ],
    "notes": "",
    "createdAt": "2026-12-07T21:18:39.501Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 24,
+   "teamName": "Women's Water Polo",
+   "athleteName": "Jada Keen",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "My Monday/Wednesday class goes from 2:45pm to 5:00 pm NOT 4:00 pm.",
+   "createdAt": "2026-12-07T21:45:43.695Z"
   }
  ],
  "abroad": [
