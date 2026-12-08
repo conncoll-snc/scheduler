@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T10:00:22.043168+00:00",
+ "generatedAt": "2026-12-08T13:35:59.478896+00:00",
  "teams": [
   {
    "id": 1,
@@ -14687,6 +14687,41 @@
    ],
    "notes": "",
    "createdAt": "2026-12-08T04:55:29.346Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 18,
+   "teamName": "Women's Swimming & Diving",
+   "athleteName": "Kate Doucette",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "aft-1615"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1900"
+    }
+   ],
+   "notes": "Tuesday 4-6:45 class",
+   "createdAt": "2026-12-08T13:35:32.705Z"
   }
  ],
  "abroad": [
