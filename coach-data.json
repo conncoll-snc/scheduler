@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T14:23:24.387807+00:00",
+ "generatedAt": "2026-12-08T14:28:45.061943+00:00",
  "teams": [
   {
    "id": 1,
@@ -14773,6 +14773,49 @@
    ],
    "notes": "Work in Arbo either on Wednesday or Thursday from 12:30-3:30",
    "createdAt": "2026-12-08T14:22:09.013Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Peyton Gray",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-08T14:27:23.285Z"
   }
  ],
  "abroad": [
