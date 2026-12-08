@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:26:47.998808+00:00",
+ "generatedAt": "2026-12-08T16:41:55.349404+00:00",
  "teams": [
   {
    "id": 1,
@@ -14984,6 +14984,25 @@
    ],
    "notes": "",
    "createdAt": "2026-12-08T16:25:51.005Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Madelyn 'Maddie' Ruzzo",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-08T16:41:15.288Z"
   }
  ],
  "abroad": [
