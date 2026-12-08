@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:46:07.851032+00:00",
+ "generatedAt": "2026-12-08T01:57:15.800320+00:00",
  "teams": [
   {
    "id": 1,
@@ -14522,6 +14522,77 @@
    ],
    "notes": "My Monday/Wednesday class goes from 2:45pm to 5:00 pm NOT 4:00 pm.",
    "createdAt": "2026-12-07T21:45:43.695Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Joseph Whelan",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "lab-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-08T01:55:36.461Z"
   }
  ],
  "abroad": [
