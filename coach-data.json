@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:55:00.019126+00:00",
+ "generatedAt": "2026-12-08T20:00:34.642746+00:00",
  "teams": [
   {
    "id": 1,
@@ -3542,30 +3542,22 @@
  "submissions": [
   {
    "semester": "Spring 2027",
-   "teamId": 4,
-   "teamName": "Women's Volleyball",
-   "athleteName": "Reagan Pace",
-   "classYear": "So.",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Grady Brandstatter",
+   "classYear": "Sr.",
    "blocks": [
     {
      "day": "Mon",
      "blockId": "m75-0900"
     },
     {
-     "day": "Mon",
-     "blockId": "m75-1315"
-    },
-    {
-     "day": "Mon",
-     "blockId": "m75-1445"
+     "day": "Tue",
+     "blockId": "t75-1315"
     },
     {
      "day": "Tue",
-     "blockId": "t75-1025"
-    },
-    {
-     "day": "Tue",
-     "blockId": "lab-1900"
+     "blockId": "t75-1445"
     },
     {
      "day": "Wed",
@@ -3576,28 +3568,20 @@
      "blockId": "w75-1315"
     },
     {
-     "day": "Wed",
-     "blockId": "w75-1445"
+     "day": "Thu",
+     "blockId": "r75-1315"
     },
     {
      "day": "Thu",
-     "blockId": "r75-1025"
-    },
-    {
-     "day": "Thu",
-     "blockId": "lab-1315"
+     "blockId": "r75-1445"
     },
     {
      "day": "Fri",
-     "blockId": "f75-0900"
-    },
-    {
-     "day": "Fri",
-     "blockId": "f75-1150"
+     "blockId": "f75-1315"
     }
    ],
-   "notes": "My lab on Tuesday is from 6-8:45 not 7-9:45.",
-   "createdAt": "2026-12-08T19:54:24.244Z"
+   "notes": "",
+   "createdAt": "2026-12-08T19:58:25.893Z"
   },
   {
    "semester": "Spring 2027",
