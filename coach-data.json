@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:49:16.008677+00:00",
+ "generatedAt": "2026-12-08T16:48:33.686682+00:00",
  "teams": [
   {
    "id": 1,
@@ -15126,6 +15126,69 @@
  "abroad": [
   {
    "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteId": 3,
+   "athleteName": "Thomas Rooney"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteId": 5,
+   "athleteName": "Dylan Hoke"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteId": 20,
+   "athleteName": "Charlie Riegel"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteId": 27,
+   "athleteName": "Rafael Moro"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteId": 36,
+   "athleteName": "Henry Lester"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 73,
+   "athleteName": "Meredith du Four"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 76,
+   "athleteName": "Serena Moore"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 77,
+   "athleteName": "Reese Ziegler"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 3,
+   "teamName": "Field Hockey",
+   "athleteId": 83,
+   "athleteName": "Isabelle Steiner"
+  },
+  {
+   "semester": "Spring 2027",
    "teamId": 3,
    "teamName": "Field Hockey",
    "athleteId": 94,
@@ -15140,66 +15203,17 @@
   },
   {
    "semester": "Spring 2027",
-   "teamId": 3,
-   "teamName": "Field Hockey",
-   "athleteId": 83,
-   "athleteName": "Isabelle Steiner"
+   "teamId": 4,
+   "teamName": "Women's Volleyball",
+   "athleteId": 98,
+   "athleteName": "Sienna McCormack"
   },
   {
    "semester": "Spring 2027",
-   "teamId": 3,
-   "teamName": "Field Hockey",
-   "athleteId": 73,
-   "athleteName": "Meredith du Four"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 3,
-   "teamName": "Field Hockey",
-   "athleteId": 77,
-   "athleteName": "Reese Ziegler"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 3,
-   "teamName": "Field Hockey",
-   "athleteId": 76,
-   "athleteName": "Serena Moore"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteId": 20,
-   "athleteName": "Charlie Riegel"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteId": 5,
-   "athleteName": "Dylan Hoke"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteId": 36,
-   "athleteName": "Henry Lester"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteId": 27,
-   "athleteName": "Rafael Moro"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteId": 3,
-   "athleteName": "Thomas Rooney"
+   "teamId": 4,
+   "teamName": "Women's Volleyball",
+   "athleteId": 100,
+   "athleteName": "Sarah Woodhouse"
   },
   {
    "semester": "Spring 2027",
@@ -15214,20 +15228,6 @@
    "teamName": "Women's Volleyball",
    "athleteId": 107,
    "athleteName": "Josie Kelly"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 4,
-   "teamName": "Women's Volleyball",
-   "athleteId": 100,
-   "athleteName": "Sarah Woodhouse"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 4,
-   "teamName": "Women's Volleyball",
-   "athleteId": 98,
-   "athleteName": "Sienna McCormack"
   },
   {
    "semester": "Spring 2027",
