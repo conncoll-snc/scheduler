@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:07:28.118633+00:00",
+ "generatedAt": "2026-12-09T02:27:48.365842+00:00",
  "teams": [
   {
    "id": 1,
@@ -3540,6 +3540,29 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 22,
+   "teamName": "Men's Lacrosse",
+   "athleteName": "Cooper Growney",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-09T02:26:53.716Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 22,
