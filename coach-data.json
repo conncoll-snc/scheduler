@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T20:55:29.286468+00:00",
+ "generatedAt": "2026-12-09T23:02:01Z",
  "teams": [
   {
    "id": 1,
@@ -3540,6 +3540,57 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 8,
+   "teamName": "M/W Sailing",
+   "athleteName": "Wyatt Tauber",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1445"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-09T22:59:55.342Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 1,
