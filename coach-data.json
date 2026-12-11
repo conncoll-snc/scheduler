@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:26:00Z",
+ "generatedAt": "2026-12-11T12:30:26Z",
  "teams": [
   {
    "id": 1,
@@ -17474,6 +17474,27 @@
    "teamName": "Women's Soccer",
    "athleteId": 38,
    "athleteName": "Maia Kafer"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 61,
+   "athleteName": "Victoria Barakat"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 52,
+   "athleteName": "Talia Metz-Topodas"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 69,
+   "athleteName": "Virginia Head"
   }
  ]
 }
