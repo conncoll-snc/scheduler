@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T23:36:14Z",
+ "generatedAt": "2026-12-11T12:26:00Z",
  "teams": [
   {
    "id": 1,
@@ -17439,6 +17439,41 @@
    "teamName": "Women's Volleyball",
    "athleteId": 98,
    "athleteName": "Sienna McCormack"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 66,
+   "athleteName": "Eleanore Hickman"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 48,
+   "athleteName": "Rian Goertz"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 41,
+   "athleteName": "Chloe Koubel"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 44,
+   "athleteName": "Saylor Redfearn"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 2,
+   "teamName": "Women's Soccer",
+   "athleteId": 38,
+   "athleteName": "Maia Kafer"
   }
  ]
 }
