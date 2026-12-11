@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T19:01:59Z",
+ "generatedAt": "2026-12-11T19:28:49Z",
  "teams": [
   {
    "id": 1,
@@ -1277,11 +1277,6 @@
      "id": 244,
      "name": "Simon Potoma",
      "classYear": "So."
-    },
-    {
-     "id": 245,
-     "name": "Tony Reynoso",
-     "classYear": "Fy."
     },
     {
      "id": 246,
@@ -3540,6 +3535,151 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 19,
+   "teamName": "M/W Squash",
+   "athleteName": "Anna Martin",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-0900"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-11T19:27:51.455Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 18,
+   "teamName": "Women's Swimming & Diving",
+   "athleteName": "Natalie Rassiger",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1445"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-11T19:27:51.325Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 13,
+   "teamName": "Men's Basketball",
+   "athleteName": "Max Portnoy",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-11T19:27:50.966Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 14,
