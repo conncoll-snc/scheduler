@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T19:56:48Z",
+ "generatedAt": "2026-12-11T20:06:43Z",
  "teams": [
   {
    "id": 1,
@@ -3535,6 +3535,53 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 10,
+   "teamName": "Women's Rowing",
+   "athleteName": "Elizabeth Madden",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-11T20:05:50.599Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 18,
