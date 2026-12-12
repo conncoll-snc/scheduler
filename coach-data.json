@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T14:41:05Z",
+ "generatedAt": "2026-12-12T15:10:45Z",
  "teams": [
   {
    "id": 1,
@@ -1744,7 +1744,7 @@
     },
     {
      "id": 334,
-     "name": "Valeria Santiago Dedós",
+     "name": "Valeria Santiago Ded\u00f3s",
      "classYear": "Jr."
     },
     {
@@ -3537,6 +3537,65 @@
  "submissions": [
   {
    "semester": "Spring 2027",
+   "teamId": 23,
+   "teamName": "Women's Lacrosse",
+   "athleteName": "Kendall Rogers",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-12T15:10:19.435Z"
+  },
+  {
+   "semester": "Spring 2027",
    "teamId": 10,
    "teamName": "Women's Rowing",
    "athleteName": "Catie Baker",
@@ -3575,7 +3634,7 @@
      "blockId": "f75-1150"
     }
    ],
-   "notes": "Campus tour guide-still figuring out schedule, 1 unscheduled class and 1 unscheduled FLAC section that I’m still waiting to hear about",
+   "notes": "Campus tour guide-still figuring out schedule, 1 unscheduled class and 1 unscheduled FLAC section that I\u2019m still waiting to hear about",
    "createdAt": "2026-12-12T14:40:37.550Z"
   },
   {
@@ -3998,7 +4057,7 @@
      "blockId": "f75-1025"
     }
    ],
-   "notes": "On Thursday my lab is from 11:50 to 1:50 not 11:50 to 1:05. That option wasn’t listed",
+   "notes": "On Thursday my lab is from 11:50 to 1:50 not 11:50 to 1:05. That option wasn\u2019t listed",
    "createdAt": "2026-12-12T02:25:14.672Z"
   },
   {
@@ -4538,7 +4597,7 @@
      "blockId": "r75-1315"
     }
    ],
-   "notes": "I’ll have work study and one class with some odd meeting that I don’t know yet.",
+   "notes": "I\u2019ll have work study and one class with some odd meeting that I don\u2019t know yet.",
    "createdAt": "2026-12-11T18:49:57.527Z"
   },
   {
@@ -10599,7 +10658,7 @@
      "blockId": "f75-1445"
     }
    ],
-   "notes": "I am adding a fifth class but can’t submit it yet because I have to wait 2 weeks to get an overprint form from the school",
+   "notes": "I am adding a fifth class but can\u2019t submit it yet because I have to wait 2 weeks to get an overprint form from the school",
    "createdAt": "2026-12-04T21:56:26.987Z"
   },
   {
@@ -13102,7 +13161,7 @@
      "blockId": "f75-0900"
     }
    ],
-   "notes": "On Monday Wednesday Friday what I put as 9:00-10:15 is actually a 9:25-10:15 but that wasn’t an option",
+   "notes": "On Monday Wednesday Friday what I put as 9:00-10:15 is actually a 9:25-10:15 but that wasn\u2019t an option",
    "createdAt": "2026-12-03T18:53:27.505Z"
   },
   {
@@ -13247,7 +13306,7 @@
      "blockId": "f75-0900"
     }
    ],
-   "notes": "I am holding tutoring hours, but I am not entirely sure when those will be… Sorry!",
+   "notes": "I am holding tutoring hours, but I am not entirely sure when those will be\u2026 Sorry!",
    "createdAt": "2026-12-03T18:53:27.361Z"
   },
   {
@@ -14597,7 +14656,7 @@
      "blockId": "r75-1150"
     }
    ],
-   "notes": "I will be working as much as I can also, but don’t have a concrete schedule of that yet!",
+   "notes": "I will be working as much as I can also, but don\u2019t have a concrete schedule of that yet!",
    "createdAt": "2026-12-03T15:52:40.096Z"
   },
   {
@@ -14707,7 +14766,7 @@
      "blockId": "f75-1315"
     }
    ],
-   "notes": "I have a lab on friday from 10:25-12:25 But that wasn’t an option so I tried to block out that time.",
+   "notes": "I have a lab on friday from 10:25-12:25 But that wasn\u2019t an option so I tried to block out that time.",
    "createdAt": "2026-12-03T15:52:40.012Z"
   },
   {
@@ -16963,7 +17022,7 @@
    "semester": "Spring 2027",
    "teamId": 14,
    "teamName": "Women's Basketball",
-   "athleteName": "Valeria Santiago Dedós",
+   "athleteName": "Valeria Santiago Ded\u00f3s",
    "classYear": "Jr.",
    "blocks": [
     {
