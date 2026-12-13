@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T20:57:11.186083Z",
+ "generatedAt": "2026-12-13T21:01:49.850357Z",
  "teams": [
   {
    "id": 1,
@@ -3535,6 +3535,53 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 17,
+   "teamName": "Men's Swimming & Diving",
+   "athleteName": "Cole Canaday",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-13T21:00:58.725Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 17,
