@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:00:37.139694Z",
+ "generatedAt": "2026-12-13T20:57:11.186083Z",
  "teams": [
   {
    "id": 1,
@@ -3535,6 +3535,135 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 17,
+   "teamName": "Men's Swimming & Diving",
+   "athleteName": "Alex Pahlevanpour",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w50-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f50-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-13T20:56:30.708Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 17,
+   "teamName": "Men's Swimming & Diving",
+   "athleteName": "Brendan Guiliano",
+   "classYear": "Sr.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-13T20:56:13.545Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 17,
+   "teamName": "Men's Swimming & Diving",
+   "athleteName": "Dawson Rice",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-13T20:55:55.739Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 10,
