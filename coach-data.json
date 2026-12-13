@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T15:10:45Z",
+ "generatedAt": "2026-12-13T16:41:04.516544Z",
  "teams": [
   {
    "id": 1,
@@ -3535,6 +3535,57 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 10,
+   "teamName": "Women's Rowing",
+   "athleteName": "Artemis Lisker",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1900"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-0900"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1315"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-13T16:40:35.809Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 23,
