@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:58:53.352677Z",
+ "generatedAt": "2026-12-14T22:21:33.173856Z",
  "teams": [
   {
    "id": 1,
@@ -3535,6 +3535,61 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 19,
+   "teamName": "M/W Squash",
+   "athleteName": "Adam Elkaliuoby",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1150"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    },
+    {
+     "day": "Fri",
+     "blockId": "f75-1150"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-14T22:20:50.044Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 19,
