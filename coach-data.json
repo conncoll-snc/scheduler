@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:56:56.791670Z",
+  "generatedAt": "2026-12-15T18:16:32.286223Z",
   "teams": [
     {
       "id": 1,
@@ -3535,6 +3535,65 @@
     }
   ],
   "submissions": [
+    {
+      "semester": "Spring 2027",
+      "teamId": 7,
+      "teamName": "Men's Water Polo",
+      "athleteName": "Jack Dillon",
+      "classYear": "Fy.",
+      "blocks": [
+        {
+          "day": "Mon",
+          "blockId": "m50-1025"
+        },
+        {
+          "day": "Mon",
+          "blockId": "m75-0900"
+        },
+        {
+          "day": "Mon",
+          "blockId": "m75-1315"
+        },
+        {
+          "day": "Tue",
+          "blockId": "t75-0900"
+        },
+        {
+          "day": "Tue",
+          "blockId": "t75-1315"
+        },
+        {
+          "day": "Wed",
+          "blockId": "w50-1025"
+        },
+        {
+          "day": "Wed",
+          "blockId": "w75-0900"
+        },
+        {
+          "day": "Wed",
+          "blockId": "w75-1315"
+        },
+        {
+          "day": "Thu",
+          "blockId": "r50-1025"
+        },
+        {
+          "day": "Thu",
+          "blockId": "r75-0900"
+        },
+        {
+          "day": "Thu",
+          "blockId": "r75-1315"
+        },
+        {
+          "day": "Fri",
+          "blockId": "f50-0900"
+        }
+      ],
+      "notes": "",
+      "createdAt": "2026-12-15T18:15:33.491Z"
+    },
     {
       "semester": "Spring 2027",
       "teamId": 7,
