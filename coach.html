@@ -226,25 +226,25 @@
 
     <section class="panel" aria-labelledby="h-top5">
       <h2 id="h-top5">Top 5 best lift slots — 8 AM to 3 PM</h2>
-      <p class="panel-sub" id="top5sub">Ranked by how many submitted athletes can be there for the <strong>full hour</strong>. Only slots starting between 8:00 AM and 3:00 PM are ranked — the 6 and 7 AM slots are always the fullest and late afternoon fills more easily, so this list focuses on the hardest hours to schedule. Tardy athletes (over 20 usable minutes, but arriving late or leaving early for class + 15 min travel each way) are shown as a bonus count. A lift is only led with <strong>10 or more full-hour athletes</strong> — except small-roster teams, which lift no matter what.</p>
+      <p class="panel-sub" id="top5sub">Ranked by how many submitted athletes you get for a <strong>full lift</strong> — full-hour athletes plus tardy athletes (over 20 usable minutes, but arriving late or leaving early for class + 15 min travel each way), already added together. Tardy athletes are present for the lift; the group is together until they have to go. Only slots starting between 8:00 AM and 3:00 PM are ranked — the 6 and 7 AM slots are always the fullest and late afternoon fills more easily, so this list focuses on the hardest hours to schedule. A lift is only led with <strong>10 or more full-hour athletes</strong> — except small-roster teams, which lift no matter what.</p>
       <ol class="top5" id="top5"></ol>
     </section>
 
     <section class="panel" aria-labelledby="h-daily4">
       <h2 id="h-daily4">Best 4 slots each day — 6 AM to 5 PM</h2>
-      <p class="panel-sub">The four best lift slots on each day across all lift hours, ranked the same way as the Top 5: most full-hour athletes first, tardy count as the tiebreak. Use this when you want the best option on one specific day, early mornings included.</p>
+      <p class="panel-sub">The four best lift slots on each day across all lift hours, ranked the same way as the Top 5: most athletes for a full lift first (full-hour plus tardy, already added), full-hour count as the tiebreak. Use this when you want the best option on one specific day, early mornings included.</p>
       <div id="daily4"></div>
     </section>
 
     <section class="panel" aria-labelledby="h-heat">
       <h2 id="h-heat">Heat map — who can lift, hour by hour</h2>
-      <p class="panel-sub">Each cell: big number = athletes available for the <strong>full hour (FULL)</strong>; small number = additional <strong>tardy</strong> athletes. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted.</p>
+      <p class="panel-sub">Each cell: big number = athletes you get for a <strong>full lift</strong> — full-hour plus tardy (over 20 usable minutes), already added together, no mental math. The small number underneath is how many of that total are <strong>tardy</strong>: present for the lift, but arriving late or leaving early, so you have the group together until they go. Cell color follows that same full-lift total. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted.</p>
       <div class="heat-wrap"><table class="heat" id="heatTable" aria-label="Lift availability heat map, Monday to Friday, 6 AM to 6 PM"></table></div>
       <div class="legend">
-        <span><span class="sw" style="background:#002F5F"></span>Most full-hour athletes</span>
+        <span><span class="sw" style="background:#002F5F"></span>Most athletes for a full lift (full-hour + tardy)</span>
         <span><span class="sw" style="background:#9EC3DE"></span>Some</span>
         <span><span class="sw" style="background:var(--surface-2);border:1px solid var(--line)"></span>None</span>
-        <span>FULL = whole hour free · TARDY = over 20 usable min, late in or early out · CANNOT = 20 usable min or less</span>
+        <span>Big number = full lift total (FULL + TARDY) · FULL = whole hour free · TARDY = over 20 usable min, present for the lift but late in or early out — group together until they go · CANNOT = 20 usable min or less</span>
       </div>
       <div id="cellDetail"></div>
     </section>
@@ -907,8 +907,8 @@ function renderTop5(team, an, heat){
     if (c.slot.start>=480 && c.slot.start<=900) all.push(c);
   }); });
   all.sort(function(a,b){
-    if (b.full!==a.full) return b.full-a.full;
     if ((b.full+b.tardy)!==(a.full+a.tardy)) return (b.full+b.tardy)-(a.full+a.tardy);
+    if (b.full!==a.full) return b.full-a.full;
     if (a.slot.start!==b.slot.start) return a.slot.start-b.slot.start;
     return DAYS.indexOf(a.day)-DAYS.indexOf(b.day);
   });
@@ -924,7 +924,7 @@ function renderTop5(team, an, heat){
       ? '<span class="badge small">Small roster — lifts regardless</span>'
       : (viable?'<span class="badge ok">✓ Lead it — 10+ full</span>':'<span class="badge no">Below 10 full — don\'t lead</span>');
     return '<li><span class="rank">'+(i+1)+'</span><span><span class="slot">'+DAY_FULL[c.day]+' · '+slotLabel(c.slot)+'</span> '+badge+
-      '<br><span class="counts"><strong>'+c.full+' full-hour</strong> · '+c.tardy+' tardy · '+c.cannot+' cannot</span></span></li>';
+      '<br><span class="counts"><strong>'+(c.full+c.tardy)+' for a full lift</strong> ('+c.full+' full-hour · '+c.tardy+' tardy) · '+c.cannot+' cannot</span></span></li>';
   }).join("");
 }
 function renderDaily4(team, an, heat){
@@ -935,8 +935,8 @@ function renderDaily4(team, an, heat){
   }
   el.innerHTML=heat.map(function(row, di){
     var cells=row.slice().sort(function(a,b){
-      if (b.full!==a.full) return b.full-a.full;
       if ((b.full+b.tardy)!==(a.full+a.tardy)) return (b.full+b.tardy)-(a.full+a.tardy);
+      if (b.full!==a.full) return b.full-a.full;
       return a.slot.start-b.slot.start;
     }).slice(0,4);
     var items=cells.map(function(c,i){
@@ -945,31 +945,32 @@ function renderDaily4(team, an, heat){
         ? '<span class="badge small">Small roster — lifts regardless</span>'
         : (viable?'<span class="badge ok">✓ Lead it — 10+ full</span>':'<span class="badge no">Below 10 full — don\'t lead</span>');
       return '<li><span class="rank">'+(i+1)+'</span><span><span class="slot">'+slotLabel(c.slot)+'</span> '+badge+
-        '<br><span class="counts"><strong>'+c.full+' full-hour</strong> · '+c.tardy+' tardy · '+c.cannot+' cannot</span></span></li>';
+        '<br><span class="counts"><strong>'+(c.full+c.tardy)+' for a full lift</strong> ('+c.full+' full-hour · '+c.tardy+' tardy) · '+c.cannot+' cannot</span></span></li>';
     }).join("");
     return '<div class="day4"><h3>'+DAY_FULL[DAYS[di]]+'</h3><ol class="top5">'+items+'</ol></div>';
   }).join("");
 }
-function heatColor(cell, maxFull){
-  if (!maxFull || cell.full===0) return {bg:"var(--surface-2)", fg:"var(--ink)"};
-  var r=cell.full/maxFull;
+function heatColor(cell, maxTotal){
+  var total=cell.full+cell.tardy;
+  if (!maxTotal || total===0) return {bg:"var(--surface-2)", fg:"var(--ink)"};
+  var r=total/maxTotal;
   /* light blue #9EC3DE -> navy #002F5F */
   var t=Math.pow(r,0.8);
   var cr=Math.round(158+(0-158)*t), cg=Math.round(195+(47-195)*t), cb=Math.round(222+(95-222)*t);
   return {bg:"rgb("+cr+","+cg+","+cb+")", fg: t>0.55?"#FFFFFF":"#132433"};
 }
 function renderHeat(team, an, heat){
-  var maxFull=0;
-  heat.forEach(function(row){ row.forEach(function(c){ if(c.full>maxFull)maxFull=c.full; }); });
+  var maxTotal=0;
+  heat.forEach(function(row){ row.forEach(function(c){ var t=c.full+c.tardy; if(t>maxTotal)maxTotal=t; }); });
   var html='<thead><tr><th class="time" scope="col"><span class="sr-only">Time</span></th>'+
     DAYS.map(function(d){ return '<th scope="col">'+d+'</th>'; }).join("")+'</tr></thead><tbody>';
   SLOTS.forEach(function(slot, si){
     html+='<tr><th class="time" scope="row">'+slotLabel(slot)+'</th>';
     DAYS.forEach(function(day, di){
-      var c=heat[di][si], col=heatColor(c, maxFull);
+      var c=heat[di][si], col=heatColor(c, maxTotal);
       var sel=state.selectedCell && state.selectedCell.day===day && state.selectedCell.start===slot.start;
-      html+='<td><button type="button" class="cell'+(sel?" selected":"")+'" style="background:'+col.bg+';color:'+col.fg+'" data-day="'+day+'" data-start="'+slot.start+'" aria-label="'+DAY_FULL[day]+' '+slotLabel(slot)+': '+c.full+' full, '+c.tardy+' tardy, '+c.cannot+' cannot. View details.">'+
-        '<span class="full">'+c.full+'</span><span class="tardy">+'+c.tardy+' tardy</span></button></td>';
+      html+='<td><button type="button" class="cell'+(sel?" selected":"")+'" style="background:'+col.bg+';color:'+col.fg+'" data-day="'+day+'" data-start="'+slot.start+'" aria-label="'+DAY_FULL[day]+' '+slotLabel(slot)+': '+(c.full+c.tardy)+' for a full lift, '+c.full+' full hour, '+c.tardy+' tardy, '+c.cannot+' cannot. View details.">'+
+        '<span class="full">'+(c.full+c.tardy)+'</span><span class="tardy">('+c.tardy+' tardy)</span></button></td>';
     });
     html+='</tr>';
   });
@@ -1014,7 +1015,7 @@ function renderHeatDetail(team, an, heat){
     return '<div class="dcol"><h4>'+title+' ('+people.length+')</h4><ul>'+items+'</ul></div>';
   }
   $("cellDetail").innerHTML='<div class="detail"><h3>'+DAY_FULL[c.day]+' · '+slotLabel(c.slot)+' — '+esc(team.name)+'</h3>'+
-    '<p class="dsub"><strong>'+c.full+' FULL</strong> · <strong>'+c.tardy+' TARDY</strong> · <strong>'+c.cannot+' CANNOT</strong> out of '+c.details.length+' submitted &nbsp;'+verdict+'</p>'+
+    '<p class="dsub"><strong>'+(c.full+c.tardy)+' for a full lift</strong> ('+c.full+' FULL + '+c.tardy+' TARDY) · <strong>'+c.cannot+' CANNOT</strong> out of '+c.details.length+' submitted &nbsp;'+verdict+'<br>Tardy athletes are present for the lift — they arrive late or leave early, so you have the group together until they go.</p>'+
     '<div class="dcols">'+group("FULL","Full hour")+group("TARDY","Tardy — why")+group("CANNOT","Cannot — why")+'</div></div>';
   $("cellDetail").scrollIntoView({behavior:"smooth", block:"nearest"});
 }
