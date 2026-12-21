@@ -105,7 +105,13 @@
   .cell{width:100%;min-height:3rem;border:1.5px solid transparent;border-radius:7px;font:inherit;padding:5px 2px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;background:var(--surface-2);color:var(--ink)}
   .cell .full{font-family:"Barlow Condensed",sans-serif;font-size:19px;font-weight:700}
   .cell .tardy{font-size:10.5px;font-weight:600;opacity:.85}
+  .cell{position:relative}
   .cell.selected{border-color:var(--navy);box-shadow:0 0 0 2px var(--sky)}
+  .cell.split-selected{border-color:var(--warn);box-shadow:0 0 0 2.5px var(--warn)}
+  .cell .split-tag{position:absolute;top:2px;right:2px;background:var(--warn);color:#fff;font-size:10px;font-weight:700;border-radius:999px;padding:0 6px;line-height:1.5}
+  .split-cols{display:grid;gap:14px}
+  @media(min-width:760px){.split-cols{grid-template-columns:1fr 1fr 1fr}}
+  .split-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
   .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--ink-soft);margin-top:10px}
   .legend .sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px}
 
@@ -238,7 +244,7 @@
 
     <section class="panel" aria-labelledby="h-heat">
       <h2 id="h-heat">Heat map — who can lift, hour by hour</h2>
-      <p class="panel-sub">Each cell: big number = athletes you get for a <strong>full lift</strong> — full-hour plus tardy (over 20 usable minutes), already added together, no mental math. The small number underneath is how many of that total are <strong>tardy</strong>: present for the lift, but arriving late or leaving early, so you have the group together until they go. Cell color follows that same full-lift total. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted.</p>
+      <p class="panel-sub">Each cell: big number = athletes you get for a <strong>full lift</strong> — full-hour plus tardy (over 20 usable minutes), already added together, no mental math. The small number underneath is how many of that total are <strong>tardy</strong>: present for the lift, but arriving late or leaving early, so you have the group together until they go. Cell color follows that same full-lift total. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted. <strong>Build a split:</strong> tap two slots in the same day (for example Thursday 8 AM and noon) to see Group A, Group B, and who you would still be missing. Tap a selected slot again to unselect it.</p>
       <div class="heat-wrap"><table class="heat" id="heatTable" aria-label="Lift availability heat map, Monday to Friday, 6 AM to 6 PM"></table></div>
       <div class="legend">
         <span><span class="sw" style="background:#002F5F"></span>Most athletes for a full lift (full-hour + tardy)</span>
@@ -246,6 +252,7 @@
         <span><span class="sw" style="background:var(--surface-2);border:1px solid var(--line)"></span>None</span>
         <span>Big number = full lift total (FULL + TARDY) · FULL = whole hour free · TARDY = over 20 usable min, present for the lift but late in or early out — group together until they go · CANNOT = 20 usable min or less</span>
       </div>
+      <div id="splitDetail"></div>
       <div id="cellDetail"></div>
     </section>
 
@@ -394,7 +401,7 @@ var YEARS = ["Fy.","So.","Jr.","Sr."];
 
 /* ============ State ============ */
 var DATA = null;
-var state = { teamId:null, semester:"Spring 2027", selectedCell:null };
+var state = { teamId:null, semester:"Spring 2027", selectedCell:null, splitSel:[] };
 
 /* ============ Pending actions (localStorage) ============ */
 /* Each action Lea takes is stored here so it survives a refresh until the
@@ -969,8 +976,10 @@ function renderHeat(team, an, heat){
     DAYS.forEach(function(day, di){
       var c=heat[di][si], col=heatColor(c, maxTotal);
       var sel=state.selectedCell && state.selectedCell.day===day && state.selectedCell.start===slot.start;
-      html+='<td><button type="button" class="cell'+(sel?" selected":"")+'" style="background:'+col.bg+';color:'+col.fg+'" data-day="'+day+'" data-start="'+slot.start+'" aria-label="'+DAY_FULL[day]+' '+slotLabel(slot)+': '+(c.full+c.tardy)+' for a full lift, '+c.full+' full hour, '+c.tardy+' tardy, '+c.cannot+' cannot. View details.">'+
-        '<span class="full">'+(c.full+c.tardy)+'</span><span class="tardy">('+c.tardy+' tardy)</span></button></td>';
+      var splitIdx=-1;
+      state.splitSel.forEach(function(x,i){ if(x.day===day && x.start===slot.start) splitIdx=i; });
+      html+='<td><button type="button" class="cell'+(sel?" selected":"")+(splitIdx>=0?" split-selected":"")+'" style="background:'+col.bg+';color:'+col.fg+'" data-day="'+day+'" data-start="'+slot.start+'" aria-pressed="'+(splitIdx>=0?"true":"false")+'" aria-label="'+DAY_FULL[day]+' '+slotLabel(slot)+': '+(c.full+c.tardy)+' for a full lift, '+c.full+' full hour, '+c.tardy+' tardy, '+c.cannot+' cannot. View details.">'+
+        (splitIdx>=0?'<span class="split-tag">'+(splitIdx===0?"A":"B")+'</span>':"")+'<span class="full">'+(c.full+c.tardy)+'</span><span class="tardy">('+c.tardy+' tardy)</span></button></td>';
     });
     html+='</tr>';
   });
@@ -981,21 +990,117 @@ function renderHeat(team, an, heat){
     btns[i].addEventListener("click", function(){
       var day=this.getAttribute("data-day"), start=parseInt(this.getAttribute("data-start"),10);
       state.selectedCell={day:day, start:start};
-      renderHeatDetail(team, an, heat);
+      /* Toggle this slot in the split selection: up to two slots, one day.
+         Tapping a selected slot unselects it; tapping a slot on another
+         day starts a new split on that day; a third slot replaces the
+         earliest pick. */
+      var idx=-1;
+      state.splitSel.forEach(function(x,i){ if(x.day===day && x.start===start) idx=i; });
+      if (idx>=0) state.splitSel.splice(idx,1);
+      else {
+        if (state.splitSel.length && state.splitSel[0].day!==day) state.splitSel=[];
+        state.splitSel.push({day:day, start:start});
+        if (state.splitSel.length>2) state.splitSel.shift();
+        state.splitSel.sort(function(a,b){ return a.start-b.start; });
+      }
       renderHeatSelection();
+      renderSplit(team, an, heat);
+      renderHeatDetail(team, an, heat, true);
+      if (state.splitSel.length===2){
+        var sp=$("splitDetail"); if(sp) sp.scrollIntoView({behavior:"smooth", block:"nearest"});
+      }
     });
   }
-  if (state.selectedCell) renderHeatDetail(team, an, heat);
+  renderSplit(team, an, heat);
+  if (state.selectedCell) renderHeatDetail(team, an, heat, true);
   else $("cellDetail").innerHTML="";
 }
 function renderHeatSelection(){
   var btns=$("heatTable").querySelectorAll(".cell");
   for (var i=0;i<btns.length;i++){
-    var on=state.selectedCell && btns[i].getAttribute("data-day")===state.selectedCell.day && parseInt(btns[i].getAttribute("data-start"),10)===state.selectedCell.start;
+    var day=btns[i].getAttribute("data-day"), start=parseInt(btns[i].getAttribute("data-start"),10);
+    var on=state.selectedCell && day===state.selectedCell.day && start===state.selectedCell.start;
     btns[i].classList.toggle("selected", !!on);
+    var splitIdx=-1;
+    state.splitSel.forEach(function(x,j){ if(x.day===day && x.start===start) splitIdx=j; });
+    btns[i].classList.toggle("split-selected", splitIdx>=0);
+    btns[i].setAttribute("aria-pressed", splitIdx>=0?"true":"false");
+    var tag=btns[i].querySelector(".split-tag");
+    if (splitIdx>=0){
+      if (!tag){ tag=document.createElement("span"); tag.className="split-tag"; btns[i].appendChild(tag); }
+      tag.textContent=splitIdx===0?"A":"B";
+    } else if (tag) tag.remove();
   }
 }
-function renderHeatDetail(team, an, heat){
+function renderSplit(team, an, heat){
+  var el=$("splitDetail"); if(!el) return;
+  var sel=state.splitSel;
+  if (!sel.length){ el.innerHTML=""; return; }
+  function cellFor(x){
+    var di=DAYS.indexOf(x.day), si=SLOTS.findIndex(function(s){return s.start===x.start;});
+    return (di>=0&&si>=0)?heat[di][si]:null;
+  }
+  var clearBtn='<button type="button" class="btn small" id="splitClear">Clear split</button>';
+  function wireClear(){
+    var b=$("splitClear");
+    if (b) b.addEventListener("click", function(){
+      state.splitSel=[]; renderHeatSelection(); renderSplit(team, an, heat);
+    });
+  }
+  if (sel.length===1){
+    var c1=cellFor(sel[0]);
+    el.innerHTML='<div class="detail"><div class="split-head"><h3>Split — '+DAY_FULL[sel[0].day]+'</h3>'+clearBtn+'</div>'+
+      '<p class="dsub">Group A slot picked: <strong>'+slotLabel(c1.slot)+'</strong> ('+(c1.full+c1.tardy)+' for a full lift). Tap a second slot on '+DAY_FULL[sel[0].day]+' to see Group A, Group B, and who you would still be missing. Tap the picked slot again to unselect it.</p></div>';
+    wireClear(); return;
+  }
+  var cA=cellFor(sel[0]), cB=cellFor(sel[1]);
+  var byNameB={};
+  cB.details.forEach(function(d){ byNameB[d.name]=d; });
+  var onlyA=[], onlyB=[], either=[], cannotBoth=[];
+  cA.details.forEach(function(a){
+    var b=byNameB[a.name];
+    var canA=a.status!=="CANNOT", canB=b && b.status!=="CANNOT";
+    if (canA && canB) either.push({a:a,b:b});
+    else if (canA) onlyA.push({a:a,b:b});
+    else if (canB) onlyB.push({a:a,b:b});
+    else cannotBoth.push({a:a,b:b});
+  });
+  /* Suggested assignment: either-slot athletes go to whichever group is
+     currently smaller, so the split comes out balanced. Each athlete is
+     counted once; either athletes are marked so Lea can move them. */
+  var groupA=onlyA.slice(), groupB=onlyB.slice();
+  either.slice().sort(function(x,y){ return byFirstName(x.a,y.a); }).forEach(function(e){
+    if (groupA.length<=groupB.length) groupA.push(e); else groupB.push(e);
+  });
+  function item(e, which){
+    var d=which==="A"?e.a:e.b;
+    var flex=(e.a.status!=="CANNOT" && e.b && e.b.status!=="CANNOT");
+    var pill=d.status==="FULL"?'<span class="pill full">FULL</span>':'<span class="pill tardy">TARDY · '+d.usable+' usable min</span>';
+    var why=d.status==="TARDY"&&d.reasons.length?'<span class="why">'+esc(d.reasons.join(" · "))+'</span>':"";
+    return '<li>'+esc(d.name)+' <span style="color:var(--ink-soft)">'+esc(d.classYear||"")+'</span> '+pill+(flex?' <span class="pill tardy">either slot</span>':"")+why+'</li>';
+  }
+  function col(title, list, which){
+    var items=list.slice().sort(function(x,y){ return byFirstName(x.a,y.a); }).map(function(e){ return item(e,which); }).join("");
+    return '<div class="dcol"><h4>'+title+' ('+list.length+')</h4>'+(list.length?'<ul>'+items+'</ul>':'<p style="margin:0;color:var(--ink-soft);font-size:14px">None</p>')+'</div>';
+  }
+  var missingItems=cannotBoth.slice().sort(function(x,y){ return byFirstName(x.a,y.a); }).map(function(e){
+    return '<li>'+esc(e.a.name)+' <span style="color:var(--ink-soft)">'+esc(e.a.classYear||"")+'</span> <span class="pill cannot">cannot either slot</span></li>';
+  }).join("");
+  missingItems+=an.missing.slice().sort(byFirstName).map(function(a){
+    return '<li>'+esc(a.name)+' <span style="color:var(--ink-soft)">'+esc(a.classYear||"")+'</span> <span class="pill cannot">no schedule submitted</span></li>';
+  }).join("");
+  var missingCount=cannotBoth.length+an.missing.length;
+  var covered=onlyA.length+onlyB.length+either.length;
+  el.innerHTML='<div class="detail"><div class="split-head"><h3>Split — '+DAY_FULL[sel[0].day]+' · '+esc(team.name)+'</h3>'+clearBtn+'</div>'+
+    '<p class="dsub">Running <strong>'+slotLabel(cA.slot)+'</strong> and <strong>'+slotLabel(cB.slot)+'</strong> covers <strong>'+covered+' of '+cA.details.length+' submitted athletes</strong>, each counted once: '+onlyA.length+' can only do '+slotLabel(cA.slot)+', '+onlyB.length+' can only do '+slotLabel(cB.slot)+', and '+either.length+' can do either (marked <span class="pill tardy">either slot</span> and assigned below to balance the groups — move them as you like). <strong>'+missingCount+' still missing</strong> with this split. Tardy athletes are present for the lift but arrive late or leave early.</p>'+
+    '<div class="split-cols">'+
+    col("Group A — "+slotLabel(cA.slot), groupA, "A")+
+    col("Group B — "+slotLabel(cB.slot), groupB, "B")+
+    '<div class="dcol"><h4>Still missing ('+missingCount+')</h4>'+(missingCount?'<ul>'+missingItems+'</ul>':'<p style="margin:0;color:var(--ink-soft);font-size:14px">Nobody — this split covers everyone required.</p>')+'</div>'+
+    '</div></div>';
+  wireClear();
+}
+function renderHeatDetail(team, an, heat, noScroll){
   var sc=state.selectedCell; if(!sc) return;
   var di=DAYS.indexOf(sc.day), si=SLOTS.findIndex(function(s){return s.start===sc.start;});
   if (di<0||si<0){ $("cellDetail").innerHTML=""; return; }
@@ -1017,7 +1122,7 @@ function renderHeatDetail(team, an, heat){
   $("cellDetail").innerHTML='<div class="detail"><h3>'+DAY_FULL[c.day]+' · '+slotLabel(c.slot)+' — '+esc(team.name)+'</h3>'+
     '<p class="dsub"><strong>'+(c.full+c.tardy)+' for a full lift</strong> ('+c.full+' FULL + '+c.tardy+' TARDY) · <strong>'+c.cannot+' CANNOT</strong> out of '+c.details.length+' submitted &nbsp;'+verdict+'<br>Tardy athletes are present for the lift — they arrive late or leave early, so you have the group together until they go.</p>'+
     '<div class="dcols">'+group("FULL","Full hour")+group("TARDY","Tardy — why")+group("CANNOT","Cannot — why")+'</div></div>';
-  $("cellDetail").scrollIntoView({behavior:"smooth", block:"nearest"});
+  if (!noScroll) $("cellDetail").scrollIntoView({behavior:"smooth", block:"nearest"});
 }
 function renderLists(team, an){
   $("listsSub").innerHTML = (an.exempt
@@ -1253,7 +1358,7 @@ function init(){
   $("semFall").addEventListener("click", function(){ setSemester("Fall 2026"); });
   $("semSpring").addEventListener("click", function(){ setSemester("Spring 2027"); });
   $("teamSelect").addEventListener("change", function(){
-    state.teamId=this.value; state.selectedCell=null; render();
+    state.teamId=this.value; state.selectedCell=null; state.splitSel=[]; render();
   });
   $("coachViewSelect").addEventListener("change", function(){
     if (this.value){ window.open("team.html?team="+encodeURIComponent(this.value), "_blank"); this.value=""; }
@@ -1292,6 +1397,7 @@ function setSemester(sem, skipRender){
   $("semFall").setAttribute("aria-pressed", sem==="Fall 2026"?"true":"false");
   $("semSpring").setAttribute("aria-pressed", sem==="Spring 2027"?"true":"false");
   state.selectedCell=null;
+  state.splitSel=[];
   if (DATA) updateFreshness();
   if (!skipRender && DATA) render();
 }
