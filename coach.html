@@ -246,7 +246,7 @@
 
     <section class="panel" aria-labelledby="h-heat">
       <h2 id="h-heat">Heat map — who can lift, hour by hour</h2>
-      <p class="panel-sub">Each cell: big number = athletes you get for a <strong>full lift</strong> — full-hour plus tardy (at least 40 usable minutes), already added together, no mental math. The small number underneath is how many of that total are <strong>tardy</strong>: present for the lift, but arriving late or leaving early, so you have the group together until they go. Cell color follows that same full-lift total. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted. <strong>Build a split:</strong> tap up to three slots in the same day (for example Thursday 8 AM, noon, and 4 PM) to see Group A, Group B, Group C, and who you would still be missing. Tap a selected slot again to unselect it.</p>
+      <p class="panel-sub">Each cell: big number = athletes you get for a <strong>full lift</strong> — full-hour plus tardy (at least 40 usable minutes), already added together, no mental math. The small number underneath is how many of that total are <strong>tardy</strong>: present for the lift, but arriving late or leaving early, so you have the group together until they go. Cell color follows that same full-lift total. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted. <strong>Build a split:</strong> tap up to three slots in the same day (for example Thursday 8 AM, noon, and 4 PM) to see Group A, Group B, Group C, and who you would still be missing. <strong>Weekly contact check:</strong> tap slots on different days instead (for example Monday 9 AM, Wednesday noon, and Thursday 4 PM) to see who you would come into contact with 3 of 3, 2 of 3, 1 of 3, or not at all that week. Tap a selected slot again to unselect it.</p>
       <div class="heat-wrap"><table class="heat" id="heatTable" aria-label="Lift availability heat map, Monday to Friday, 6 AM to 6 PM"></table></div>
       <div class="legend">
         <span><span class="sw" style="background:#002F5F"></span>Most athletes for a full lift (full-hour + tardy)</span>
@@ -993,15 +993,15 @@ function renderHeat(team, an, heat){
       var day=this.getAttribute("data-day"), start=parseInt(this.getAttribute("data-start"),10);
       state.selectedCell={day:day, start:start};
       /* Toggle this slot in the split selection: up to three slots
-         (A, B, C), one day. Tapping a selected slot unselects it;
-         tapping a slot on another day starts a new split on that day;
-         a fourth slot replaces the earliest pick. Letters follow
-         time order; seq remembers pick order for replacement. */
+         (A, B, C), anywhere in the week. Same-day picks build a
+         split; picks across days build a weekly contact check.
+         Tapping a selected slot unselects it; a fourth slot
+         replaces the earliest pick. Letters follow day-then-time
+         order; seq remembers pick order for replacement. */
       var idx=-1;
       state.splitSel.forEach(function(x,i){ if(x.day===day && x.start===start) idx=i; });
       if (idx>=0) state.splitSel.splice(idx,1);
       else {
-        if (state.splitSel.length && state.splitSel[0].day!==day) state.splitSel=[];
         state.splitSeq=(state.splitSeq||0)+1;
         state.splitSel.push({day:day, start:start, seq:state.splitSeq});
         if (state.splitSel.length>3){
@@ -1009,7 +1009,7 @@ function renderHeat(team, an, heat){
           state.splitSel.forEach(function(x,i){ if((x.seq||0)<(state.splitSel[oldest].seq||0)) oldest=i; });
           state.splitSel.splice(oldest,1);
         }
-        state.splitSel.sort(function(a,b){ return a.start-b.start; });
+        state.splitSel.sort(function(a,b){ return DAYS.indexOf(a.day)-DAYS.indexOf(b.day) || a.start-b.start; });
       }
       renderHeatSelection();
       renderSplit(team, an, heat);
@@ -1058,7 +1058,7 @@ function renderSplit(team, an, heat){
   if (sel.length===1){
     var c1=cellFor(sel[0]);
     el.innerHTML='<div class="detail"><div class="split-head"><h3>Split — '+DAY_FULL[sel[0].day]+'</h3>'+clearBtn+'</div>'+
-      '<p class="dsub">Group A slot picked: <strong>'+slotLabel(c1.slot)+'</strong> ('+(c1.full+c1.tardy)+' for a full lift). Tap a second slot on '+DAY_FULL[sel[0].day]+' to see the split and who you would still be missing; tap a third slot to add Group C. Tap the picked slot again to unselect it.</p></div>';
+      '<p class="dsub">Slot A picked: <strong>'+DAY_FULL[sel[0].day]+' '+slotLabel(c1.slot)+'</strong> ('+(c1.full+c1.tardy)+' for a full lift). Tap more slots on '+DAY_FULL[sel[0].day]+' to build a same-day split, or tap slots on other days (for example Wednesday noon and Thursday 4 PM) for a weekly contact check. Tap the picked slot again to unselect it.</p></div>';
     wireClear(); return;
   }
   var cells=sel.map(cellFor), letters=["A","B","C"].slice(0,sel.length);
@@ -1071,6 +1071,44 @@ function renderSplit(team, an, heat){
     if (can.length) athletes.push({ds:ds, can:can});
     else cannotAny.push({ds:ds, can:can});
   });
+
+  /* Weekly contact check: selected slots span more than one day.
+     Contact = FULL or TARDY (at least 40 usable minutes) at that
+     session. Bucket every submitted athlete by how many of the
+     selected sessions they can attend: all, some, or none. */
+  var multiDay=sel.some(function(x){ return x.day!==sel[0].day; });
+  if (multiDay){
+    var total=sel.length;
+    var everyone=athletes.concat(cannotAny);
+    function sessLabel(i){ return letters[i]+" \u00b7 "+DAY_FULL[sel[i].day]+" "+slotLabel(cells[i].slot); }
+    function contactItem(e){
+      var pills=e.ds.map(function(d,i){
+        var cls=d.status==="FULL"?"full":(d.status==="TARDY"?"tardy":"cannot");
+        var txt=sel[i].day+" "+slotLabel(cells[i].slot)+(d.status==="TARDY"?" tardy "+d.usable+" min":(d.status==="CANNOT"?" cannot":""));
+        return '<span class="pill '+cls+'">'+txt+'</span>';
+      }).join(" ");
+      return '<li>'+esc(e.ds[0].name)+' <span style="color:var(--ink-soft)">'+esc(e.ds[0].classYear||"")+'</span> '+pills+'</li>';
+    }
+    var buckets=[];
+    for (var k=total;k>=0;k--) buckets.push(everyone.filter(function(e){ return e.can.length===k; }));
+    var noSub=an.missing.slice().sort(byFirstName);
+    var cols=buckets.map(function(list,bi){
+      var kk=total-bi;
+      var items=list.slice().sort(function(x,y){ return byFirstName(x.ds[0],y.ds[0]); }).map(contactItem).join("");
+      if (kk===0) items+=noSub.map(function(a){
+        return '<li>'+esc(a.name)+' <span style="color:var(--ink-soft)">'+esc(a.classYear||"")+'</span> <span class="pill cannot">no schedule submitted</span></li>';
+      }).join("");
+      var head=kk===0?("0/"+total+" \u2014 no contact ("+(list.length+noSub.length)+")"):(kk+"/"+total+" contact ("+list.length+")");
+      return '<div class="dcol"><h4>'+head+'</h4>'+(items?'<ul>'+items+'</ul>':'<p style="margin:0;color:var(--ink-soft);font-size:14px">None</p>')+'</div>';
+    }).join("");
+    var sessList=sel.map(function(x,i){ return '<strong>'+sessLabel(i)+'</strong>'; }).join(", ").replace(/, ([^,]*)$/, " and $1");
+    var countsText=buckets.map(function(list,bi){ return list.length+" get "+(total-bi)+" of "+total; }).join(", ");
+    var hintW=total<3?" Tap a third slot on any day to check a full week.":"";
+    el.innerHTML='<div class="detail"><div class="split-head"><h3>Weekly contact \u2014 '+esc(team.name)+'</h3>'+clearBtn+'</div>'+
+      '<p class="dsub">Running '+sessList+': of '+everyone.length+' submitted athletes, '+countsText+'. Contact means FULL or TARDY (at least 40 usable minutes) at that session; tardy athletes arrive late or leave early but are present for the lift.'+(noSub.length?' '+noSub.length+' required athlete'+(noSub.length===1?" has":"s have")+' not submitted a schedule and sit in no contact until they do.':"")+hintW+'</p>'+
+      '<div class="split-cols'+(total===3?" cols-4":"")+'">'+cols+'</div></div>';
+    wireClear(); return;
+  }
   /* Suggested assignment: athletes who can only do one slot are fixed
      there first. Flexible athletes (can do more than one selected slot)
      then go, fewest options first, to whichever group they can attend
