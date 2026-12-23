@@ -234,7 +234,7 @@
 
     <section class="panel" aria-labelledby="h-top5">
       <h2 id="h-top5">Top 5 best lift slots — 8 AM to 3 PM</h2>
-      <p class="panel-sub" id="top5sub">Ranked by how many submitted athletes you get for a <strong>full lift</strong> — full-hour athletes plus tardy athletes (over 20 usable minutes, but arriving late or leaving early for class + 15 min travel each way), already added together. Tardy athletes are present for the lift; the group is together until they have to go. Only slots starting between 8:00 AM and 3:00 PM are ranked — the 6 and 7 AM slots are always the fullest and late afternoon fills more easily, so this list focuses on the hardest hours to schedule. A lift is only led with <strong>10 or more full-hour athletes</strong> — except small-roster teams, which lift no matter what.</p>
+      <p class="panel-sub" id="top5sub">Ranked by how many submitted athletes you get for a <strong>full lift</strong> — full-hour athletes plus tardy athletes (at least 40 usable minutes, but arriving late or leaving early for class + 15 min travel each way), already added together. Tardy athletes are present for the lift; the group is together until they have to go. Only slots starting between 8:00 AM and 3:00 PM are ranked — the 6 and 7 AM slots are always the fullest and late afternoon fills more easily, so this list focuses on the hardest hours to schedule. A lift is only led with <strong>10 or more full-hour athletes</strong> — except small-roster teams, which lift no matter what.</p>
       <ol class="top5" id="top5"></ol>
     </section>
 
@@ -246,13 +246,13 @@
 
     <section class="panel" aria-labelledby="h-heat">
       <h2 id="h-heat">Heat map — who can lift, hour by hour</h2>
-      <p class="panel-sub">Each cell: big number = athletes you get for a <strong>full lift</strong> — full-hour plus tardy (over 20 usable minutes), already added together, no mental math. The small number underneath is how many of that total are <strong>tardy</strong>: present for the lift, but arriving late or leaving early, so you have the group together until they go. Cell color follows that same full-lift total. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted. <strong>Build a split:</strong> tap up to three slots in the same day (for example Thursday 8 AM, noon, and 4 PM) to see Group A, Group B, Group C, and who you would still be missing. Tap a selected slot again to unselect it.</p>
+      <p class="panel-sub">Each cell: big number = athletes you get for a <strong>full lift</strong> — full-hour plus tardy (at least 40 usable minutes), already added together, no mental math. The small number underneath is how many of that total are <strong>tardy</strong>: present for the lift, but arriving late or leaving early, so you have the group together until they go. Cell color follows that same full-lift total. Tap any cell to see every athlete's status for that slot and why anyone is tardy or can't make it. Only submitted athletes are counted. <strong>Build a split:</strong> tap up to three slots in the same day (for example Thursday 8 AM, noon, and 4 PM) to see Group A, Group B, Group C, and who you would still be missing. Tap a selected slot again to unselect it.</p>
       <div class="heat-wrap"><table class="heat" id="heatTable" aria-label="Lift availability heat map, Monday to Friday, 6 AM to 6 PM"></table></div>
       <div class="legend">
         <span><span class="sw" style="background:#002F5F"></span>Most athletes for a full lift (full-hour + tardy)</span>
         <span><span class="sw" style="background:#9EC3DE"></span>Some</span>
         <span><span class="sw" style="background:var(--surface-2);border:1px solid var(--line)"></span>None</span>
-        <span>Big number = full lift total (FULL + TARDY) · FULL = whole hour free · TARDY = over 20 usable min, present for the lift but late in or early out — group together until they go · CANNOT = 20 usable min or less</span>
+        <span>Big number = full lift total (FULL + TARDY) · FULL = whole hour free · TARDY = 40–59 usable min, present for the lift but late in or early out — group together until they go · CANNOT = under 40 usable min</span>
       </div>
       <div id="splitDetail"></div>
       <div id="cellDetail"></div>
@@ -641,7 +641,7 @@ function fmtSubmitted(iso){
 /* ============ Attendance math ============ */
 /* For one athlete on one day, in one hourly slot:
    class blocks block out [start-15, end+15) (travel each way).
-   usable >= 60 -> FULL; 21..59 -> TARDY (with why); <=20 -> CANNOT (with why). */
+   usable >= 60 -> FULL; 40..59 -> TARDY (with why); <40 -> CANNOT (with why). An athlete needs 40 usable minutes minimum. */
 function slotStatus(blockIds, slot){
   var intervals=[]; /* {from,to,block} clipped to the slot */
   (blockIds||[]).forEach(function(id){
@@ -662,7 +662,7 @@ function slotStatus(blockIds, slot){
   var usable=60-blocked;
   if (usable>=60) return {status:"FULL", usable:60, reasons:[]};
   var reasons=[];
-  if (usable<=20){
+  if (usable<40){
     intervals.forEach(function(iv){
       reasons.push(iv.block.label+" + 15 min travel each way leaves only "+usable+" usable min");
     });
