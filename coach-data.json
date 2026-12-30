@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:07:57.852356Z",
+  "generatedAt": "2026-12-30T21:12:38.504039Z",
   "teams": [
     {
       "id": 1,
@@ -3535,6 +3535,37 @@
     }
   ],
   "submissions": [
+    {
+      "semester": "Spring 2027",
+      "teamId": 15,
+      "teamName": "Men's Ice Hockey",
+      "athleteName": "Shane Zarcone",
+      "classYear": "Sr.",
+      "blocks": [
+        {
+          "day": "Tue",
+          "blockId": "t75-0900"
+        },
+        {
+          "day": "Tue",
+          "blockId": "t75-1025"
+        },
+        {
+          "day": "Thu",
+          "blockId": "r75-0900"
+        },
+        {
+          "day": "Thu",
+          "blockId": "r75-1025"
+        },
+        {
+          "day": "Thu",
+          "blockId": "lab-1315"
+        }
+      ],
+      "notes": "",
+      "createdAt": "2026-12-30T21:11:55.874Z"
+    },
     {
       "semester": "Spring 2027",
       "teamId": 15,
